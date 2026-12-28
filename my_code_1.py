@@ -112,7 +112,8 @@ def Requests(url):
         print("no response !")
     return response
 
-def extract_json_by_type(selector, schema_type):
+def extract_json_by_type(selector, schema_type) -> dict:
+    """Find and return the first application/ld+json block matching @type == schema_type."""
     scripts = selector.xpath('//script[@type="application/ld+json"]/text()').getall()
 
     for script in scripts:
@@ -127,7 +128,67 @@ def extract_json_by_type(selector, schema_type):
     return None
 
 
-def main():
+def extract_size_chart(size_chart_url) -> dict:
+    """Fetch size chart JSON API and parse product, body, and conversion tables."""
+    if not size_chart_url:
+        return None
+
+    # Size chart endpoint JSON return karta hai jiske "content" key me HTML hota hai
+    response = Requests(size_chart_url)
+    if not response or response.status_code != 200:
+        return None
+
+    content_html = response.json().get("content", "")
+    if not content_html:
+        return None
+
+    chart_sel = Selector(text=content_html)
+    size_chart = {}
+
+    # 1. Product measurements: dropdown se size code (e.g. 44) -> label (e.g. XS) map karo
+    size_map = {}
+    for opt in chart_sel.xpath('//select[@id="measuring-guide-select-size"]/option'):
+        val = opt.attrib.get("value", "").replace("size_", "")
+        label = opt.xpath("normalize-space(.)").get()
+        if val and label:
+            size_map[val] = label
+
+    # Har size ke table se dimension -> measurement extract karo
+    product_measurements = {}
+    for table_div in chart_sel.xpath('//div[@id="fitguide-content-01"]//div[@data-size]'):
+        size_code = table_div.attrib.get("data-size", "")
+        size_label = size_map.get(size_code, size_code)
+        rows = {}
+        for tr in table_div.xpath(".//table//tr"):
+            cells = [c.xpath("normalize-space(.)").get() for c in tr.xpath("./td")]
+            if len(cells) >= 2:
+                rows[cells[0]] = cells[1]
+        if rows:
+            product_measurements[size_label] = rows
+    if product_measurements:
+        size_chart["product_measurements"] = product_measurements
+
+    # 2. Body measurements & Size conversion tables extract karo
+    for tab_id, key in [("fitguide-content-02", "body_measurements"), ("fitguide-content-03", "size_conversion")]:
+        table = chart_sel.xpath(f'//div[@id="{tab_id}"]//table')
+        if not table:
+            continue
+        trs = table.xpath(".//tr")
+        if not trs:
+            continue
+        headers = [c.xpath("normalize-space(.)").get() or "Size" for c in trs[0].xpath("./th|./td")]
+        rows = []
+        for tr in trs[1:]:
+            cells = [c.xpath("normalize-space(.)").get() for c in tr.xpath("./th|./td")]
+            if cells:
+                rows.append(dict(zip(headers, cells)) if len(cells) == len(headers) else cells)
+        if rows:
+            size_chart[key] = rows
+
+    return size_chart
+
+
+def main() -> dict:
     try:
         # res=Requests('https://diesel.com/en-us/jackets/j-five-wrd-akad-black/A219810AKAD9XX.html')
         # res=Requests('https://diesel.com/en-us/crossbody-bags/1dr-dome-crossbody-multicolor/X10369P9473HB753.html')
@@ -136,6 +197,8 @@ def main():
             res = f.read()
 
         selector = Selector(text=res)
+
+        # --- 1. Product JSON-LD se basic product details ---
         product_data = extract_json_by_type(selector, "Product")
         if not product_data:
             print("Product JSON not found!")
@@ -146,6 +209,7 @@ def main():
         brand_data = product_data.get("brand", {})
         brand = brand_data.get("name") if isinstance(brand_data, dict) else brand_data
 
+        # Offers dict (ya list ho to first item) se price, currency, url, availability
         offers = product_data.get("offers", {})
         if isinstance(offers, list):
             offers = offers[0] if offers else {}
@@ -157,6 +221,7 @@ def main():
         is_available = "instock" in availability.lower()
         images = product_data.get("image", [])
 
+        # --- 2. BreadcrumbList JSON-LD se navigation breadcrumbs (name + link) ---
         breadcrumb_data = extract_json_by_type(selector, "BreadcrumbList")
         breadcrumbs = []
         if breadcrumb_data:
@@ -168,15 +233,56 @@ def main():
                         "link": item.get("@id") or item.get("url"),
                     })
 
-        print("Name:", name)
-        print("SKU:", sku)
-        print("Brand:", brand)
-        print("URL:", url)
-        print("Currency:", currency)
-        print("Price:", price)
-        print("Available:", is_available, f"({availability})")
-        print("Images:", images)
-        print("Breadcrumbs:", breadcrumbs)
+        # --- 3. Product variants (type + unique values list) ---
+        variant_groups = {}
+        for el in selector.xpath('//*[@data-attr-variation]'):
+            variation = el.xpath('./@data-attr-variation').get()
+            display_value = el.xpath('./@data-attr-display-value').get()# or el.xpath('./@data-value-label').get()
+            if variation and display_value:
+                values = variant_groups.setdefault(variation, [])
+                if display_value not in values:
+                    values.append(display_value)
+
+        variants = [{"type": k, "value": v} for k, v in variant_groups.items()]
+
+        # --- 4. Size chart URL aur usse full size chart data ---
+        size_chart_url = selector.xpath(
+            '//button[@id="size-guide-panel" and contains(normalize-space(.), "Size chart")]/@data-href'
+        ).get()
+        size_chart = extract_size_chart(size_chart_url)
+
+        # --- 5. Product details accordion (outer sections -> inner key/value subsections) ---
+        product_details = []
+        for group in selector.xpath('//div[@class="pdp_menu-details__container"]/div[contains(@class, "pdp_menu-details__group")]'):
+            section_title = group.xpath('normalize-space(./h3//button)').get()
+            if not section_title:
+                continue
+
+            sub_sections = []
+            for title_el in group.xpath('.//div[contains(@class, "ac-panel")]//*[contains(@class, "title")]'):
+                sub_key = title_el.xpath('normalize-space(.)').get()
+                parent = title_el.xpath('..')
+                values = [t.strip() for t in parent.xpath('.//text()').getall() if t.strip()]
+                if sub_key in values:
+                    values.remove(sub_key)
+                if sub_key:
+                    sub_sections.append({"key": sub_key, "value": values})
+
+            product_details.append({"key": section_title, "value": sub_sections})
+
+        # print("Name:", name)
+        # print("SKU:", sku)
+        # print("Brand:", brand)
+        # print("URL:", url)
+        # print("Currency:", currency)
+        # print("Price:", price)
+        # print("Available:", is_available, f"({availability})")
+        # print("Images:", images)
+        # print("Breadcrumbs:", breadcrumbs)
+        # print("Variants:", variants)
+        # print("Size Chart URL:", size_chart_url)
+        # print("Size Chart:", json.dumps(size_chart, indent=2))
+        print("Product_Details:", json.dumps(product_details, indent=2, ensure_ascii=False))
 
     except Exception as e:
         print("[ERROR] :", e)
