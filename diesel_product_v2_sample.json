@@ -1,0 +1,757 @@
+{
+  "product_id": "A265890KICX900",
+  "pid_from_link": "A265890KICX900",
+  "product_url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+  "product_name": "Nylon jacket with quilted shoulders and zip pockets",
+  "sizes": [
+    {
+      "id": "XS",
+      "name": "XS",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XS&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "S",
+      "name": "S",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=S&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "M",
+      "name": "M",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=M&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "L",
+      "name": "L",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=L&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "XL",
+      "name": "XL",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XL&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "XXL",
+      "name": "XXL",
+      "selected": false,
+      "available": true,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XXL&pid=A265890KICX900&quantity=1"
+    },
+    {
+      "id": "3XL",
+      "name": "3XL",
+      "selected": false,
+      "available": false,
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=3XL&pid=A265890KICX900&quantity=1"
+    }
+  ],
+  "colors": [
+    {
+      "id": "81E",
+      "name": "Navy Blue",
+      "selected": false,
+      "available": true,
+      "swatch_css": "background-color:#002859",
+      "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=81E&pid=A265890KICX900&quantity=1",
+      "images": [
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg"
+      ]
+    },
+    {
+      "id": "900",
+      "name": "Black",
+      "selected": true,
+      "available": true,
+      "swatch_css": "background-color:#000000",
+      "url": "https://diesel.com/en-us/product-variation?pid=A265890KICX900&quantity=1",
+      "images": [
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg"
+      ]
+    }
+  ],
+  "color_ids": [
+    "81E",
+    "900"
+  ],
+  "selected_size": null,
+  "images": [
+    "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+    "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+    "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+    "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+    "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg"
+  ],
+  "description": "Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style.",
+  "brand": "Diesel",
+  "is_available": true,
+  "price": 375.0,
+  "price_formatted": "$375.00",
+  "discount": 0.0,
+  "discount_percent": 0.0,
+  "mrp": 375.0,
+  "mrp_formatted": "$375.00",
+  "currency": "USD",
+  "breadcrumbs": [
+    {
+      "name": "Homepage",
+      "link": "https://diesel.com/en-us/"
+    },
+    {
+      "name": "Men",
+      "link": "https://diesel.com/en-us/man/"
+    },
+    {
+      "name": "Apparel",
+      "link": "https://diesel.com/en-us/man/apparel/"
+    },
+    {
+      "name": "Jackets and Outerwear",
+      "link": "https://diesel.com/en-us/man/jackets/"
+    },
+    {
+      "name": "JACKETS",
+      "link": "https://diesel.com/en-us/man/jackets/jackets/"
+    }
+  ],
+  "rating": 5,
+  "reviews": null,
+  "variants": [
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "XS",
+      "size": "XS",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "S",
+      "size": "S",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "M",
+      "size": "M",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "L",
+      "size": "L",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "XL",
+      "size": "XL",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "XXL",
+      "size": "XXL",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "81E",
+      "color": "Navy Blue",
+      "size_id": "3XL",
+      "size": "3XL",
+      "available": false,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "XS",
+      "size": "XS",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "S",
+      "size": "S",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "M",
+      "size": "M",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "L",
+      "size": "L",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "XL",
+      "size": "XL",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "XXL",
+      "size": "XXL",
+      "available": true,
+      "selected": false
+    },
+    {
+      "color_id": "900",
+      "color": "Black",
+      "size_id": "3XL",
+      "size": "3XL",
+      "available": false,
+      "selected": false
+    }
+  ],
+  "sections": {
+    "DESCRIPTION": {
+      "title": "Description",
+      "description": "Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style.",
+      "style_id": "A265890KICX",
+      "fitting": [
+        "Model is wearing a size L and is 182 cm / 5'10''",
+        "Check the size chart to choose the correct size."
+      ],
+      "size_chart_url": "https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/MeasuringGuide-Layer?measuringGuideName=dsl-top-men-25&sizeChartId=sizechart-dsl-top-men-25&fitguideVersion=enhanced&productID=A265890KICX900&categoryID=diesel-man-denimandclothing-jackets-jackets",
+      "text": "Product description Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style. ID: A265890KICX Fitting Model is wearing a size L and is 182 cm / 5'10'' Check the size chart to choose the correct size. Size chart"
+    },
+    "DETAILS, MATERIALS & CARE INSTRUCTION": {
+      "title": "Details, materials & care instruction",
+      "composition": [
+        "100%Polyamide-Nylon"
+      ],
+      "details": [
+        "Mock neck",
+        "Quilted shoulder details",
+        "Four zip pockets",
+        "Zip cuffs"
+      ],
+      "care_instructions": [
+        {
+          "title": "Washing",
+          "description": "Wash at 30° C - Delicate cycle"
+        },
+        {
+          "title": "Bleaching",
+          "description": "Do not bleach"
+        },
+        {
+          "title": "Machine Drying",
+          "description": "Do not tumble dry"
+        },
+        {
+          "title": "Ironing",
+          "description": "Iron at max 110 °C"
+        },
+        {
+          "title": "Dry Cleaning",
+          "description": "Do not dry clean"
+        },
+        {
+          "title": "Natural Drying",
+          "description": "Line dry in the shade"
+        }
+      ],
+      "text": "Materials and details Composition: 100%Polyamide-Nylon Mock neck Quilted shoulder details Four zip pockets Zip cuffs Care instructions Wash at 30° C - Delicate cycle Do not bleach Do not tumble dry Iron at max 110 °C Do not dry clean Line dry in the shade"
+    },
+    "HOUSE OF DIESEL": {
+      "title": "HOUSE OF DIESEL",
+      "items": [
+        {
+          "title": "10% off on your first order",
+          "description": "Join the program and get your first look with 10% on us."
+        },
+        {
+          "title": "Free standard shipping",
+          "description": "As a House of Diesel member you can enjoy free standard shipping on all your orders made after logging in."
+        },
+        {
+          "title": "Collect House points",
+          "description": "Earn points in-store and online every time you shop or take part in our community."
+        },
+        {
+          "title": "Enjoy exclusive perks",
+          "description": "Get access to a range of exclusive benefits and take your experience to the next level."
+        }
+      ],
+      "text": "10% off on your first order Join the program and get your first look with 10% on us. Free standard shipping As a House of Diesel member you can enjoy free standard shipping on all your orders made after logging in. Collect House points Earn points in-store and online every time you shop or take part in our community. Enjoy exclusive perks Get access to a range of exclusive benefits and take your experience to the next level. Login or Register"
+    }
+  },
+  "extra": {
+    "master_id": "A265890KICX",
+    "variant_pid": "A265890KICX900",
+    "style_code": "A265890KICX",
+    "gender": "Man",
+    "product_type": "variationGroup",
+    "selected_color": {
+      "id": "900",
+      "name": "Black"
+    },
+    "short_description": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+    "editorial_composition": "100%Polyamide-Nylon",
+    "category": {
+      "id": "diesel-man-denimandclothing-jackets-jackets",
+      "name": "JACKETS",
+      "path": [
+        "diesel-man-denimandclothing-jackets-jackets",
+        "diesel-man-denimandclothing-jackets",
+        "diesel-man-apparel",
+        "diesel-man"
+      ]
+    },
+    "tags": [
+      "Jackets and Outerwear",
+      "field"
+    ],
+    "badges": {
+      "badge_text": "responsible",
+      "tile_side_badge": null,
+      "sale_badge": null,
+      "new_product_badge": null,
+      "private_badge": null,
+      "coming_soon_badge": null,
+      "show_unisex_badge": false
+    },
+    "promotions": [
+      {
+        "calloutMsg": "",
+        "details": "",
+        "enabled": true,
+        "id": "FilterNotShippableToUS",
+        "name": null,
+        "promotionClass": "PRODUCT",
+        "rank": null
+      }
+    ],
+    "fit_guide": {
+      "0119_A1": {
+        "XS": {
+          "cm": 51.5,
+          "in": 20.27555
+        },
+        "S": {
+          "cm": 53.5,
+          "in": 21.06295
+        },
+        "M": {
+          "cm": 55.5,
+          "in": 21.85035
+        },
+        "L": {
+          "cm": 57.5,
+          "in": 22.63775
+        },
+        "XL": {
+          "cm": 60.5,
+          "in": 23.81885
+        },
+        "XXL": {
+          "cm": 63.5,
+          "in": 24.99995
+        },
+        "3XL": {
+          "cm": 66.5,
+          "in": 26.18105
+        }
+      },
+      "0119_B2": {
+        "XS": {
+          "cm": 42.5,
+          "in": 16.73225
+        },
+        "S": {
+          "cm": 43.9,
+          "in": 17.28343
+        },
+        "M": {
+          "cm": 45.3,
+          "in": 17.83461
+        },
+        "L": {
+          "cm": 46.7,
+          "in": 18.38579
+        },
+        "XL": {
+          "cm": 49.1,
+          "in": 19.33067
+        },
+        "XXL": {
+          "cm": 51.5,
+          "in": 20.27555
+        },
+        "3XL": {
+          "cm": 53.9,
+          "in": 21.22043
+        }
+      },
+      "0119_H12": {
+        "XS": {
+          "cm": 60.6,
+          "in": 23.85822
+        },
+        "S": {
+          "cm": 62.9,
+          "in": 24.76373
+        },
+        "M": {
+          "cm": 65.2,
+          "in": 25.66924
+        },
+        "L": {
+          "cm": 67.5,
+          "in": 26.57475
+        },
+        "XL": {
+          "cm": 68.3,
+          "in": 26.88971
+        },
+        "XXL": {
+          "cm": 69.1,
+          "in": 27.20467
+        },
+        "3XL": {
+          "cm": 69.9,
+          "in": 27.51963
+        }
+      },
+      "0119_J1": {
+        "XS": {
+          "cm": 58.3,
+          "in": 22.95271
+        },
+        "S": {
+          "cm": 59.6,
+          "in": 23.46452
+        },
+        "M": {
+          "cm": 60.9,
+          "in": 23.97633
+        },
+        "L": {
+          "cm": 62.2,
+          "in": 24.48814
+        },
+        "XL": {
+          "cm": 63.5,
+          "in": 24.99995
+        },
+        "XXL": {
+          "cm": 64.8,
+          "in": 25.51176
+        },
+        "3XL": {
+          "cm": 66.1,
+          "in": 26.02357
+        }
+      }
+    },
+    "attributes": [
+      {
+        "id": "DieselCustomAttributes",
+        "name": "Diesel Custom Attributes",
+        "attributes": [
+          {
+            "label": "Fit guide",
+            "value": {
+              "0119_A1": {
+                "XS": {
+                  "cm": 51.5,
+                  "in": 20.27555
+                },
+                "S": {
+                  "cm": 53.5,
+                  "in": 21.06295
+                },
+                "M": {
+                  "cm": 55.5,
+                  "in": 21.85035
+                },
+                "L": {
+                  "cm": 57.5,
+                  "in": 22.63775
+                },
+                "XL": {
+                  "cm": 60.5,
+                  "in": 23.81885
+                },
+                "XXL": {
+                  "cm": 63.5,
+                  "in": 24.99995
+                },
+                "3XL": {
+                  "cm": 66.5,
+                  "in": 26.18105
+                }
+              },
+              "0119_B2": {
+                "XS": {
+                  "cm": 42.5,
+                  "in": 16.73225
+                },
+                "S": {
+                  "cm": 43.9,
+                  "in": 17.28343
+                },
+                "M": {
+                  "cm": 45.3,
+                  "in": 17.83461
+                },
+                "L": {
+                  "cm": 46.7,
+                  "in": 18.38579
+                },
+                "XL": {
+                  "cm": 49.1,
+                  "in": 19.33067
+                },
+                "XXL": {
+                  "cm": 51.5,
+                  "in": 20.27555
+                },
+                "3XL": {
+                  "cm": 53.9,
+                  "in": 21.22043
+                }
+              },
+              "0119_H12": {
+                "XS": {
+                  "cm": 60.6,
+                  "in": 23.85822
+                },
+                "S": {
+                  "cm": 62.9,
+                  "in": 24.76373
+                },
+                "M": {
+                  "cm": 65.2,
+                  "in": 25.66924
+                },
+                "L": {
+                  "cm": 67.5,
+                  "in": 26.57475
+                },
+                "XL": {
+                  "cm": 68.3,
+                  "in": 26.88971
+                },
+                "XXL": {
+                  "cm": 69.1,
+                  "in": 27.20467
+                },
+                "3XL": {
+                  "cm": 69.9,
+                  "in": 27.51963
+                }
+              },
+              "0119_J1": {
+                "XS": {
+                  "cm": 58.3,
+                  "in": 22.95271
+                },
+                "S": {
+                  "cm": 59.6,
+                  "in": 23.46452
+                },
+                "M": {
+                  "cm": 60.9,
+                  "in": 23.97633
+                },
+                "L": {
+                  "cm": 62.2,
+                  "in": 24.48814
+                },
+                "XL": {
+                  "cm": 63.5,
+                  "in": 24.99995
+                },
+                "XXL": {
+                  "cm": 64.8,
+                  "in": 25.51176
+                },
+                "3XL": {
+                  "cm": 66.1,
+                  "in": 26.02357
+                }
+              }
+            }
+          },
+          {
+            "label": "MicroColor",
+            "value": "Black"
+          }
+        ]
+      }
+    ],
+    "quantity": {
+      "selected": 1,
+      "min": 1,
+      "max": 10
+    },
+    "size_chart": {
+      "id": "dsl-top-men-25",
+      "url": "https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/MeasuringGuide-Layer?measuringGuideName=dsl-top-men-25&sizeChartId=sizechart-dsl-top-men-25&fitguideVersion=enhanced&productID=A265890KICX900&categoryID=diesel-man-denimandclothing-jackets-jackets"
+    },
+    "size_and_fit_notes": [
+      "Model is wearing a size L and is 182 cm /  5'10''",
+      "Check the size chart to choose the correct size."
+    ],
+    "model": "Model is wearing a size L and is 182 cm /  5'10''",
+    "fitting": "Check the size chart to choose the correct size.",
+    "availability_detail": {
+      "isPreOrder": false,
+      "messages": [],
+      "additionalMessages": [],
+      "isStock": true,
+      "inStockDate": null
+    },
+    "page_title": "Men's Nylon jacket with quilted shoulders and zip pockets | Black | Diesel US",
+    "meta_description": "Discover J-GLORY-T92, Men's Nylon jacket with quilted shoulders and zip pockets in Black. Shop the largest assortment on Diesel US Official Store. New arrivals, every day!",
+    "canonical_url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+    "other_product_fields": {
+      "uuid": "66352c2f38e1cc8748e835d835",
+      "is_variant": false,
+      "is_final_sale": false,
+      "products_purchase_limit_number": 0,
+      "notify_on_available": false,
+      "is_denim": false,
+      "is_jeans": false,
+      "back_in_stock_notification_enabled": true,
+      "show_back_in_stock_notification": false,
+      "quantities": [
+        {
+          "value": "1",
+          "selected": true,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=1"
+        },
+        {
+          "value": "2",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=2"
+        },
+        {
+          "value": "3",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=3"
+        },
+        {
+          "value": "4",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=4"
+        },
+        {
+          "value": "5",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=5"
+        },
+        {
+          "value": "6",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=6"
+        },
+        {
+          "value": "7",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=7"
+        },
+        {
+          "value": "8",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=8"
+        },
+        {
+          "value": "9",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=9"
+        },
+        {
+          "value": "10",
+          "selected": false,
+          "url": "/en-us/product-variation?pid=A265890KICX900&quantity=10"
+        }
+      ],
+      "ready_to_order": false,
+      "online": true,
+      "online_flag": true,
+      "page_meta_tags": [
+        {},
+        {}
+      ],
+      "is_lite_product": false,
+      "display_store_locator_living": false,
+      "is_special_product_type": true,
+      "is_via_email": false,
+      "giftcard_custom_amount_label": "$50 - $1500",
+      "giftcard_custom_amount_error": "amount must to be between $50.00 and $1,500.00",
+      "fitguide_version": "enhanced",
+      "is_orderable": true,
+      "measuring_guide_name": "dsl-top-men-25",
+      "available_for_in_store_pickup": true,
+      "show_preorder_button": false,
+      "preorder_in_stock": false,
+      "preorder_badge_text": "Pre-order",
+      "vntana_folder": "trial",
+      "is_not_shippable_to_store": false,
+      "pdp_logo": "logo/diesel-hollow-logo",
+      "is_second_hand_collection": false,
+      "dga_fit": false,
+      "dlogo_superior_quality": false,
+      "has_denim_widget": false,
+      "is_diesel_library": false,
+      "is_responsible": false,
+      "model_fabric_color": "A265890KICX81E",
+      "is_virtual_try_on_enabled_on_pdp": false,
+      "is_members_only": false,
+      "gender_code": "M",
+      "has_badge_priority": false,
+      "show_promo_login_cta": {
+        "show": false
+      },
+      "enable_livestory": false,
+      "wish_list_master": "A265890KICX"
+    }
+  },
+  "scraped_at": "2026-12-28T10:21:56+00:00"
+}

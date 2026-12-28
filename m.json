@@ -1,0 +1,1392 @@
+{
+  "source_url": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html",
+  "final_url": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html",
+  "scraped_at": "2026-12-28T10:07:39+00:00",
+  "product_id": "8057924267035",
+  "pid_from_link": "DP11350PHIN01",
+  "product": {
+    "id": "8057924267035",
+    "master_id": "DP11350PHIN",
+    "style_code": "DP11350PHIN",
+    "name": "Pink wired earbuds and charms",
+    "name_for_tile": "Pink wired earbuds and charms",
+    "name_with_attributes": "Pink wired earbuds and charms - UNI",
+    "brand": "Diesel",
+    "gender": "Unisex",
+    "product_type": "variant",
+    "rating": 4.3,
+    "available": true,
+    "in_stock": true,
+    "availability": {
+      "isPreOrder": false,
+      "messages": [],
+      "additionalMessages": [],
+      "isStock": true,
+      "inStockDate": null
+    },
+    "price": {
+      "amount": 99.95,
+      "currency": "USD",
+      "formatted": "$99.95",
+      "decimal": "99.95",
+      "list_amount": null,
+      "list_formatted": null,
+      "on_sale": false,
+      "further_markdown": false
+    },
+    "selected_color": {
+      "id": "01",
+      "name": "Pink"
+    },
+    "colors": [
+      {
+        "id": "01",
+        "name": "Pink",
+        "selected": true,
+        "available": true,
+        "swatch_css": "background-color:#E7BAB1",
+        "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_size=UNI&pid=DP11350PHIN01&quantity=1",
+        "images": [
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg"
+        ]
+      }
+    ],
+    "sizes": [
+      {
+        "id": "UNI",
+        "name": "UNI",
+        "selected": true,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_color=01&pid=DP11350PHIN01&quantity=1"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+        "url_small": null,
+        "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1",
+        "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+        "index": "0"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+        "url_small": null,
+        "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2",
+        "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+        "index": "1"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+        "url_small": null,
+        "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3",
+        "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+        "index": "2"
+      }
+    ],
+    "description": {
+      "short": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+      "long": "Diesel Wired Earbuds combine bold industrial style with reliable wired performance — no charging needed and compatible with most USB‑C audio devices via the plug‑and‑play connector. Finished in electroplated pink and paired with matching Diesel charms in zinc alloy, they deliver a wearable standout look with Diesel’s fearless attitude. Designed for everyday use, they include a flat tangle‑free cable, built‑in microphone, and inline controls for easy music and call management. Active Noise Cancellation (ANC) up to ~20 dB enhances listening anywhere. Premium materials such as aluminum, zinc alloy, and ABS ensure durability, while extra silicone ear tips in multiple sizes offer long‑lasting comfort. Packaged in a sustainable box with a closing lid.",
+      "product_short": "Pink wired earbuds and charms",
+      "editorial_composition": "Aluminum Zinc Metal Alloy Acrylonitrile Butadiene Styrene",
+      "short_editorial_composition": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+      "style_id": "DP11350PHIN",
+      "details": [
+        "Crisp, balanced audio",
+        "Tangle-free cable",
+        "Hands-free control – Built-in mic lets you take calls or control music effortlessly",
+        "Signature pink Diesel charms",
+        "Universal USB-C connector – Easy plug-and-play with most USB-C audio devices"
+      ],
+      "composition": [
+        "Aluminum Zinc Metal Alloy Acrylonitrile Butadiene Styrene"
+      ],
+      "care_instructions": [],
+      "size_and_fit_notes": [],
+      "size_and_fit": [],
+      "model": null,
+      "fitting": null
+    },
+    "category": {
+      "id": "diesel-woman-footwearandaccessories-technology-earbuds",
+      "name": "Earbuds",
+      "shopTheLookSuffixList": "C, F; I, F",
+      "shopTheLookSuggestionsSuffixList": null,
+      "VTOtype": null,
+      "isFragrancesCategory": false
+    },
+    "category_ids_path": [
+      "diesel-woman-footwearandaccessories-technology-earbuds",
+      "diesel-woman-footwearandaccessories-technology-audio",
+      "diesel-woman-footwearandaccessories-technology",
+      "diesel-woman-accessories",
+      "diesel-woman"
+    ],
+    "breadcrumbs": [
+      {
+        "position": 1,
+        "name": "Homepage",
+        "url": "https://diesel.com/en-us/"
+      },
+      {
+        "position": 2,
+        "name": "Women",
+        "url": "https://diesel.com/en-us/woman/"
+      },
+      {
+        "position": 3,
+        "name": "Accessories",
+        "url": "https://diesel.com/en-us/woman/accessories/"
+      },
+      {
+        "position": 4,
+        "name": "Tech Accessories",
+        "url": "https://diesel.com/en-us/woman/technology/"
+      },
+      {
+        "position": 5,
+        "name": "Audio",
+        "url": "https://diesel.com/en-us/woman/technology-audio/"
+      },
+      {
+        "position": 6,
+        "name": "Earbuds",
+        "url": "https://diesel.com/en-us/woman/accessories/technology/earbuds/"
+      }
+    ],
+    "tags": [],
+    "badges": {
+      "badge_text": "responsible",
+      "tile_side_badge": null,
+      "sale_badge": null,
+      "new_product_badge": null,
+      "private_badge": null,
+      "coming_soon_badge": null,
+      "show_unisex_badge": false
+    },
+    "promotions": [
+      {
+        "calloutMsg": "",
+        "details": "",
+        "enabled": true,
+        "id": "FilterNotShippableToUS",
+        "name": null,
+        "promotionClass": "PRODUCT",
+        "rank": null
+      }
+    ],
+    "attributes": [
+      {
+        "id": "DieselCustomAttributes",
+        "name": "Diesel Custom Attributes",
+        "attributes": [
+          {
+            "label": "MicroColor",
+            "value": "Pink"
+          }
+        ]
+      }
+    ],
+    "fit_guide": null,
+    "size_chart": {
+      "id": null,
+      "url": null,
+      "raw": null
+    },
+    "variation_attributes": [
+      {
+        "id": "color",
+        "name": "Color",
+        "swatchable": true,
+        "values": [
+          {
+            "id": "01",
+            "value": "01",
+            "name": "Pink",
+            "selected": true,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_size=UNI&pid=DP11350PHIN01&quantity=1",
+            "swatch_css": "background-color:#E7BAB1",
+            "images": [
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+                "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+                "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+                "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "size",
+        "name": "Size",
+        "swatchable": false,
+        "values": [
+          {
+            "id": "UNI",
+            "value": "UNI",
+            "name": "UNI",
+            "selected": true,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_color=01&pid=DP11350PHIN01&quantity=1"
+          }
+        ]
+      }
+    ],
+    "variants_raw": {
+      "attrCount": 1,
+      "productsAllPreorder": false,
+      "result": [
+        {
+          "value": "UNI",
+          "isAvailable": true
+        }
+      ]
+    },
+    "quantity": {
+      "selected": 1,
+      "min": 1,
+      "max": 10
+    },
+    "urls": {
+      "product_page": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html",
+      "selected_variant": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&quantity=1"
+    }
+  },
+  "page": {
+    "title": "Women's Pink wired earbuds and charms | Pink | Diesel {{Country}}",
+    "meta_description": "Shop now Women's Pink wired earbuds and charms in Pink. Get ready to stand out in the crowd. Discover the widest range on Diesel US",
+    "canonical_url": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html",
+    "h1": "Pink wired earbuds and charms",
+    "json_ld_product": {
+      "@context": "http://schema.org/",
+      "@type": "Product",
+      "name": "Pink wired earbuds and charms",
+      "description": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+      "mpn": "8057924267035",
+      "sku": "8057924267035",
+      "brand": {
+        "@type": "Thing",
+        "name": "Diesel"
+      },
+      "image": [
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg"
+      ],
+      "offers": {
+        "url": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/8057924267035.html",
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "99.95",
+        "availability": "http://schema.org/InStock"
+      }
+    },
+    "breadcrumbs": [
+      {
+        "position": 1,
+        "name": "Homepage",
+        "url": "https://diesel.com/en-us/"
+      },
+      {
+        "position": 2,
+        "name": "Women",
+        "url": "https://diesel.com/en-us/woman/"
+      },
+      {
+        "position": 3,
+        "name": "Accessories",
+        "url": "https://diesel.com/en-us/woman/accessories/"
+      },
+      {
+        "position": 4,
+        "name": "Tech Accessories",
+        "url": "https://diesel.com/en-us/woman/technology/"
+      },
+      {
+        "position": 5,
+        "name": "Audio",
+        "url": "https://diesel.com/en-us/woman/technology-audio/"
+      },
+      {
+        "position": 6,
+        "name": "Earbuds",
+        "url": "https://diesel.com/en-us/woman/accessories/technology/earbuds/"
+      }
+    ],
+    "utag_data": {
+      "locale": "en_US",
+      "store_country": "us",
+      "order_currency": "USD",
+      "product_badges": [
+        ""
+      ],
+      "product_condition": [
+        ""
+      ],
+      "product_id": [
+        "DP11350PHIN"
+      ],
+      "product_id_mfc": [
+        "DP11350PHIN01"
+      ],
+      "page_name": "60688 WIRED EARBUDS WIRED EARBUDS",
+      "page_context_title": "60688 wired earbuds wired earbuds",
+      "page_type": "product",
+      "page_context_type": "product",
+      "product_name": [
+        "60688 WIRED EARBUDS WIRED EARBUDS"
+      ],
+      "product_brand": [
+        "Diesel"
+      ],
+      "product_unit_price": [
+        "99.95"
+      ],
+      "product_net_price": [
+        "99.95"
+      ],
+      "product_old_price": [
+        ""
+      ],
+      "product_sale_price": [
+        "99.95"
+      ],
+      "product_category": [
+        "diesel-woman-footwearandaccessories-technology-earbuds"
+      ],
+      "product_sku": [
+        "8057924267035"
+      ],
+      "product_ean": [
+        "8057924267035"
+      ],
+      "product_season": [
+        "SS 2027"
+      ],
+      "product_newin": [
+        "0"
+      ],
+      "product_color": [
+        "01"
+      ],
+      "product_size": [
+        "UNI"
+      ],
+      "page_name_onload": "60688 WIRED EARBUDS WIRED EARBUDS",
+      "user_anonymous": "true",
+      "user_authenticated": "false",
+      "user_registered": "false",
+      "customer_id": "abIooqjNFRsdQ3rJ4vXdAQKrgJ",
+      "isBot": "false",
+      "isGoogleBot": "false",
+      "customer_ip_address": "106.202.126.52",
+      "customer_type": "prospect",
+      "customer_status": "new"
+    },
+    "long_description": "Diesel Wired Earbuds combine bold industrial style with reliable wired performance — no charging needed and compatible with most USB‑C audio devices via the plug‑and‑play connector. Finished in electroplated pink and paired with matching Diesel charms in zinc alloy, they deliver a wearable standout look with Diesel’s fearless attitude. Designed for everyday use, they include a flat tangle‑free cable, built‑in microphone, and inline controls for easy music and call management. Active Noise Cancellation (ANC) up to ~20 dB enhances listening anywhere. Premium materials such as aluminum, zinc alloy, and ABS ensure durability, while extra silicone ear tips in multiple sizes offer long‑lasting comfort. Packaged in a sustainable box with a closing lid.",
+    "style_id": "DP11350PHIN",
+    "fitting_notes": [],
+    "composition": [
+      "Aluminum Zinc Metal Alloy Acrylonitrile Butadiene Styrene"
+    ],
+    "details_list": [
+      "Crisp, balanced audio",
+      "Tangle-free cable",
+      "Hands-free control – Built-in mic lets you take calls or control music effortlessly",
+      "Signature pink Diesel charms",
+      "Universal USB-C connector – Easy plug-and-play with most USB-C audio devices"
+    ],
+    "care_instructions": [],
+    "size_chart_url": null
+  },
+  "raw": {
+    "product_variation_api": {
+      "action": "Product-Variation",
+      "queryString": "pid=DP11350PHIN01&quantity=1",
+      "locale": "en_US",
+      "originalUri": "https://diesel.com/en-us/product-variation?pid=DP11350PHIN01&quantity=1",
+      "product": {
+        "uuid": "7415a8bff4ca4ad7a87d5141d1",
+        "id": "8057924267035",
+        "productName": "Pink wired earbuds and charms",
+        "productNameForTile": "Pink wired earbuds and charms",
+        "productType": "variant",
+        "brand": "Diesel",
+        "isVariant": true,
+        "isContentAssetTop": null,
+        "productAssetTop": null,
+        "isContentAssetBottom": null,
+        "productAssetBottom": null,
+        "sectionDescription": null,
+        "isFinalSale": false,
+        "finalSaleMessage": null,
+        "cartFinalSaleMessage": null,
+        "exchangeFinalSaleMessage": null,
+        "selectedColor": {
+          "ID": "01",
+          "value": "01",
+          "description": null,
+          "displayValue": "Pink"
+        },
+        "price": {
+          "sales": {
+            "value": 99.95,
+            "currency": "USD",
+            "formatted": "$99.95",
+            "decimalPrice": "99.95",
+            "furtherMarkdown": false
+          },
+          "list": null,
+          "basedOnProductId": "8057924267035",
+          "html": "<div class=\"product-tile-body__price \">\n    \n        \n        \n\n    \n</div>\n"
+        },
+        "renderedPrice": "<div class=\"product-tile-body__price \">\n    \n        \n        \n    \n\n    <div class=\"price-default\">\n        \n            \n            <span class=\"value \">\n                \n\n    \n        \n        $100\n    \n\n\n            </span>\n        \n\n        \n    </div>\n\n    \r\n    \r\n\r\n\r\n<div class=\"price-info-omnibus\">\r\n    \r\n    \r\n</div>\r\n\r\n\n\n\n    \n</div>\n",
+        "images": {
+          "large": [
+            {
+              "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+              "index": "0",
+              "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+              "index": "1",
+              "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+              "index": "2",
+              "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            }
+          ],
+          "small": []
+        },
+        "selectedQuantity": 1,
+        "minOrderQuantity": 1,
+        "maxOrderQuantity": 10,
+        "variationAttributes": [
+          {
+            "attributeId": "color",
+            "displayName": "Color",
+            "id": "color",
+            "swatchable": true,
+            "values": [
+              {
+                "id": "01",
+                "description": null,
+                "displayValue": "Pink",
+                "value": "01",
+                "selected": true,
+                "selectable": true,
+                "vtoId": "",
+                "hexColor": "background-color:#E7BAB1",
+                "displayBorder": true,
+                "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_size=UNI&pid=DP11350PHIN01&quantity=1",
+                "images": {
+                  "large": [
+                    {
+                      "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+                      "index": "0",
+                      "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80"
+                    },
+                    {
+                      "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+                      "index": "1",
+                      "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80"
+                    },
+                    {
+                      "alt": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+                      "index": "2",
+                      "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80"
+                    }
+                  ]
+                },
+                "category": {
+                  "id": ""
+                }
+              }
+            ],
+            "selectedValue": {}
+          },
+          {
+            "attributeId": "size",
+            "displayName": "Size",
+            "id": "size",
+            "swatchable": false,
+            "values": [
+              {
+                "id": "UNI",
+                "description": null,
+                "displayValue": "UNI",
+                "value": "UNI",
+                "selected": true,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_color=01&pid=DP11350PHIN01&quantity=1"
+              }
+            ],
+            "selectedValue": {},
+            "resetUrl": "https://diesel.com/en-us/product-variation?dwvar_DP11350PHIN01_color=01&pid=DP11350PHIN01&quantity=1"
+          }
+        ],
+        "category": {
+          "id": "diesel-woman-footwearandaccessories-technology-earbuds",
+          "name": "Earbuds",
+          "shopTheLookSuffixList": "C, F; I, F",
+          "shopTheLookSuggestionsSuffixList": null,
+          "VTOtype": null,
+          "isFragrancesCategory": false
+        },
+        "variants": {
+          "attrCount": 1,
+          "productsAllPreorder": false,
+          "result": [
+            {
+              "value": "UNI",
+              "isAvailable": true
+            }
+          ]
+        },
+        "longDescription": "Diesel Wired Earbuds combine bold industrial style with reliable wired performance — no charging needed and compatible with most USB‑C audio devices via the plug‑and‑play connector. Finished in electroplated pink and paired with matching Diesel charms in zinc alloy, they deliver a wearable standout look with Diesel’s fearless attitude. Designed for everyday use, they include a flat tangle‑free cable, built‑in microphone, and inline controls for easy music and call management. Active Noise Cancellation (ANC) up to ~20 dB enhances listening anywhere. Premium materials such as aluminum, zinc alloy, and ABS ensure durability, while extra silicone ear tips in multiple sizes offer long‑lasting comfort. Packaged in a sustainable box with a closing lid.",
+        "shortDescription": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+        "productShortDescription": "Pink wired earbuds and charms",
+        "additionalPDPPromoAssets": [],
+        "deliveryPDPAccordionAssets": [],
+        "styleDescription": null,
+        "washDescription": null,
+        "editorialComposition": "Aluminum Zinc Metal Alloy Acrylonitrile Butadiene Styrene",
+        "shortEditorialComposition": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+        "closure": null,
+        "productsPurchaseLimitNumber": 0,
+        "measurementsShortDescription": null,
+        "careInstructions": [],
+        "sensorialNotes": [],
+        "ingredientsAndDisposal": null,
+        "disposalSidePanel": null,
+        "productInfoBlocks": [],
+        "sizeAndFitNotes": [],
+        "tags": [],
+        "masterID": "DP11350PHIN",
+        "videoUrl": null,
+        "additionalBanners": [],
+        "findStockistsUrl": null,
+        "notifyOnAvailable": false,
+        "recommendationProducts": {},
+        "isRelatedProductsDisabled": null,
+        "isATRecommendationsDisabled": null,
+        "isDenim": false,
+        "isJeans": false,
+        "productAsset": null,
+        "rating": 4.3,
+        "inWishList": null,
+        "promotions": [
+          {
+            "calloutMsg": "",
+            "details": "",
+            "enabled": true,
+            "id": "FilterNotShippableToUS",
+            "name": null,
+            "promotionClass": "PRODUCT",
+            "rank": null
+          }
+        ],
+        "attributes": [
+          {
+            "ID": "DieselCustomAttributes",
+            "name": "Diesel Custom Attributes",
+            "attributes": [
+              {
+                "label": "MicroColor",
+                "value": [
+                  "Pink"
+                ]
+              }
+            ]
+          }
+        ],
+        "availability": {
+          "isPreOrder": false,
+          "messages": [],
+          "additionalMessages": [],
+          "isStock": true,
+          "inStockDate": null
+        },
+        "available": true,
+        "backInStockNotificationEnabled": true,
+        "showBackInStockNotification": false,
+        "options": [],
+        "quantities": [
+          {
+            "value": "1",
+            "selected": true,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=1"
+          },
+          {
+            "value": "2",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=2"
+          },
+          {
+            "value": "3",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=3"
+          },
+          {
+            "value": "4",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=4"
+          },
+          {
+            "value": "5",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=5"
+          },
+          {
+            "value": "6",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=6"
+          },
+          {
+            "value": "7",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=7"
+          },
+          {
+            "value": "8",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=8"
+          },
+          {
+            "value": "9",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=9"
+          },
+          {
+            "value": "10",
+            "selected": false,
+            "url": "/en-us/product-variation?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&pid=8057924267035&quantity=10"
+          }
+        ],
+        "sizeChartId": null,
+        "guideJson": null,
+        "sizeChartJson": null,
+        "sizeChart": null,
+        "selectedProductUrl": "/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/DP11350PHIN01.html?dwvar_DP11350PHIN01_color=01&dwvar_DP11350PHIN01_size=UNI&quantity=1",
+        "readyToOrder": true,
+        "online": true,
+        "onlineFlag": true,
+        "pageTitle": null,
+        "pageDescription": null,
+        "pageKeywords": null,
+        "pageMetaTags": [
+          {},
+          {}
+        ],
+        "template": null,
+        "isLiteProduct": false,
+        "displayStoreLocatorLiving": false,
+        "categoryIdsPath": [
+          "diesel-woman-footwearandaccessories-technology-earbuds",
+          "diesel-woman-footwearandaccessories-technology-audio",
+          "diesel-woman-footwearandaccessories-technology",
+          "diesel-woman-accessories",
+          "diesel-woman"
+        ],
+        "isSpecialProductType": true,
+        "specialProductType": null,
+        "giftcardDenominations": [],
+        "isViaEmail": false,
+        "giftcardCustomAmountLabel": "$50 - $1500",
+        "giftcardCustomAmountError": "amount must to be between $50.00 and $1,500.00",
+        "giftcardRecipientName": null,
+        "giftcardRecipientEmail": null,
+        "giftcardRecipientMessage": null,
+        "fitguideVersion": null,
+        "fitguideSketches": null,
+        "isOrderable": true,
+        "measuringGuideName": null,
+        "availableForInStorePickup": true,
+        "showPreorderButton": null,
+        "customIsPreorder": null,
+        "preorderInStockDate": "",
+        "preorderInStock": false,
+        "customPreorderReleaseDate": null,
+        "customPreorderReleaseDateLabel": "",
+        "preorderDefaultEstimateMessage": null,
+        "preorderBadgeText": "Pre-order",
+        "show360widget": null,
+        "vntanaUUID": "",
+        "vntanaFolder": "trial",
+        "dgaStyle": null,
+        "dgaWaistRise": null,
+        "dgaLook": null,
+        "fit": null,
+        "denimWidget": null,
+        "denimWidgetImage": {
+          "alt": "Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1",
+          "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "index": "0",
+          "title": "60688 WIRED EARBUDS WIRED EARBUDS, Pink",
+          "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "raw": {},
+          "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80",
+          "displaySet": [
+            {
+              "query": "(max-width: 414px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1000&sh=1500&sm=fit"
+            },
+            {
+              "query": "(min-width: 415px) and (max-width: 768px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=768&sh=1024&sm=fit"
+            },
+            {
+              "query": "(min-width: 768px) and (max-width: 1440px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=862&sh=1149&sm=fit"
+            },
+            {
+              "query": "(min-width: 1441px) and (max-width: 1680px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1006&sh=1341&sm=fit"
+            },
+            {
+              "query": "(min-width: 1681px) and (max-width: 1920px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=800&sh=1068&sm=fit"
+            },
+            {
+              "query": "(min-width: 1921px) and (max-width: 2560px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1045&sh=1561&sm=fit"
+            }
+          ]
+        },
+        "isSecondHand": null,
+        "availableSize": null,
+        "productCondition": null,
+        "isNotShippableToStore": false,
+        "customMessagePDP": {},
+        "pdpLogo": "logo/diesel-hollow-logo",
+        "conditions": null,
+        "isSecondHandCollection": false,
+        "introResponsible": "",
+        "productNameWithAttributes": "Pink wired earbuds and charms - UNI",
+        "modelImageSize": null,
+        "fittingInfo": null,
+        "dgaFit": false,
+        "DlogoSuperiorQuality": false,
+        "hasDenimWidget": false,
+        "isDieselLibrary": false,
+        "isResponsible": false,
+        "responsibleSectionDescription": null,
+        "responsibleContents": [],
+        "modelFabricColor": "DP11350PHIN01",
+        "virtualTryOnModelId": null,
+        "isVirtualTryOnEnabledOnPDP": false,
+        "virtualTryOn360VideoLink": null,
+        "virtualTryOnProductLink": null,
+        "virtualTryOnType": null,
+        "cantReturn": true,
+        "cantReturnMessage": "Final Sale - No Returns or Exchanges",
+        "isMembersOnly": false,
+        "saleBadge": null,
+        "privateBadge": null,
+        "comingSoonBadge": null,
+        "newProductBadge": null,
+        "badgeIcon": null,
+        "badgeText": "responsible",
+        "badgeHexBordercolor": null,
+        "badgeHexTextColor": null,
+        "badgeBorderStyle": null,
+        "notifyWhenAvailableHtml": "",
+        "gender": "Unisex",
+        "genderCode": "U",
+        "showUnisexBadge": false,
+        "BadgeObject": {
+          "commercialBadgesLimit": 2,
+          "productBadgesLimit": 3,
+          "responsibleBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "promoBadge": {
+            "isPromo": true,
+            "promoBadges": []
+          },
+          "preorderBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "membersOnly": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "comingSoonBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "unisexBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "newArrival": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "textBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "textBadgePdp": {
+            "show": true,
+            "text": "Final Sale - No Returns or Exchanges",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": 5,
+            "plpHierarchy": 7,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false,
+            "onlyPDP": true
+          },
+          "collectionBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "stockBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "defaultStyle": {
+            "styles": ""
+          },
+          "virtualTryOnBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "responsibleBadges": [],
+          "commercialBadges": [],
+          "productBadges": [
+            {
+              "show": true,
+              "text": "Final Sale - No Returns or Exchanges",
+              "style": "",
+              "icon": "",
+              "tileLayer": "",
+              "showExtraInfo": false,
+              "showExtraMessage": false,
+              "showCalloutMsg": true,
+              "extraInfo": "",
+              "extraMessage": "",
+              "extraInfoIcon": "",
+              "pdpHierarchy": 5,
+              "plpHierarchy": 7,
+              "promoBadgePriority": "",
+              "responsibleBadge": {
+                "isResponsible": false
+              },
+              "membersOnlyBadge": false,
+              "iconColor": "",
+              "reservationBadge": false,
+              "onlyPDP": true
+            }
+          ]
+        },
+        "hasBadgePriority": false,
+        "showPromoLoginCTA": {
+          "show": false
+        },
+        "tileSideBadge": null,
+        "enableLivestory": false,
+        "hreflangs": null,
+        "productCertificationTag": null,
+        "pdpVideo": null,
+        "wishListMaster": "DP11350PHIN",
+        "variationGroup": {},
+        "sdd": "<!-- \"undefined\" -->\n<!-- Location:  -->\n\n",
+        "renderedImageGallery": "<div id=\"pdpCarousel-8057924267035\" class=\"carousel slide pdp-base-carousel\" aria-roledescription=\"carousel\">\n    <div class=\"swiper-container swiper product-slider-container js-product-slider-container\" data-component=\"PdpCarouselComponent\" data-swiper-active-index=\"0\" id=\"pdpMainCarousel\" data-play-label=\"Play\" data-pause-label=\"Pause\">\n        <button type=\"button\" class=\"swiper-player js-swiper-player d-none\" aria-label=\"Pause\">\n            <div class=\"play-container\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-play-fb898776f4901093ebbce9d154\"\n             class=\"icon-play null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#play\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"pause-container\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-pause-568a56749a99879106be33dcf7\"\n             class=\"icon-pause null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#pause\"/>\n        </svg>\n    \n\n\n\n            </div>\n        </button>\n        \n        <div class=\"pdp-carousel-nav\">\n            <div class=\"swiper-button-prev\" aria-controls=\"swiperCarousel-items\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-db1e1183dcc134fac1b68b1979\"\n             class=\"icon-arrow null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"swiper-pagination product-carousel-pagination\" aria-hidden=\"true\"></div>\n            <div class=\"swiper-button-next\" aria-controls=\"swiperCarousel-items\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-right-8cdc44a1849c49f7257f6d38e7\"\n             class=\"icon-arrow-right null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow-right\"/>\n        </svg>\n    \n\n\n\n            </div>\n        </div>\n        \n        <div id=\"swiperCarousel-items\" class=\"swiper-wrapper product-slides\" role=\"list\" aria-label=\"Product slides\">\n            \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"0\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        \n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\" class=\"primary-image\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1\" decoding=\"async\" fetchpriority=\"high\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"1\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        \n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\" class=\"\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2\" decoding=\"async\" fetchpriority=\"auto\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"2\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        <img class=\"lazyload \" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3\" decoding=\"async\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\" alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n            \n        </div>\n    </div>\n</div>\n<div class=\"container-button-sticky\">\n    <button data-user-action=\"shopTheLookModal\"\n        class=\"button secondary has-icon btn-anchor-shop-the-look js-btn-anchor-shop-the-look btn-anchor-shop-the-look--switch d-none\">\n        <span class=\"button__icon\">\n            \n\n\n    \n    \n        \n        <svg id=\"icon-styling-advisor-f7f822eebbb851f6a71bd8ab0c\"\n             class=\"icon-styling-advisor null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#styling-advisor\"/>\n        </svg>\n    \n\n\n\n        </span>\n        <span class=\"button__content\">\n            Complete the look\n        </span>\n    </button>\n\n    \n            <button type=\"button\"\n                    data-id=\"8057924267035\"\n                    style=\"display: none\"\n                    data-virtualtryonmodelid=\"\"\n                    data-suffix-list=\"\"\n                    data-url=\"https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/8057924267035.html\"\n                    data-vto-request-url=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-GetVtoModalTemplate?pid=8057924267035\"\n                    data-title=\"Pink wired earbuds and charms\"\n                    data-subtitle=\"Pink wired earbuds and charms\"\n                    data-price=\"$99.95\"\n                    data-toggle=\"modal\"\n                    data-target=\"#virtualTryOn\"\n                    data-vto-type=\"null\"\n                    class=\"button secondary has-icon virtual_try_on-try-it-on-ar red js-virtual-try-on-open-button\"\n                    title=\"Try it on ar\"\n                    aria-label=\"Try it on\"\n                    aria-haspopup=\"dialog\"\n                    aria-controls=\"virtualTryOn\">\n                <span class=\"button__icon\">\n                       \n\n\n    \n    \n        \n        <svg id=\"icon-camera-vto-d76907ffe236e8869da0785ed2\"\n             class=\"icon-camera-vto null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#camera-vto\"/>\n        </svg>\n    \n\n\n\n                </span>\n                <span class=\"button__content\">\n                    Try it on\n                </span>\n            </button>\n    \n\n    \n</div>\n<div class=\"notify-me-message container-success-message success-message d-none\">\r\n    <div class=\"success-message__content\">\r\n        <p>\r\n            You'll receive an email when the item is available.\r\n        </p>\r\n        \n\n\n    \n    \n        \n        <svg id=\"icon-check-white-8223ee72fe57c4903597ffa437\"\n             class=\"icon-check-white null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#check-white\"/>\n        </svg>\n    \n\n\n\r\n    </div>\r\n</div>",
+        "renderedFullScreenImages": "<div class=\"product-fullscreen-images-wrapper js-product-full-screen-images\"  role=\"dialog\" aria-modal=\"true\" aria-hidden=\"true\">\n    <div class=\"carousel slide pdp-base-carousel\">\n        <div class=\"swiper swiper-container swiper product-slider-container\" id=\"pdpOverlayCarousel\">\n            <button class=\"close-modal js-close-fullscreen-pdp-overlay\" aria-label=\"close modal\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-close-03c84c6d4620f04d823c4c1085\"\n             class=\"icon-close null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#close\"/>\n        </svg>\n    \n\n\n\n            </button>\n             <div class=\"swiper-button-prev\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-708c7c63c706c67e2392c03652\"\n             class=\"icon-arrow null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"swiper-button-next\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-right-20749d69c9d535cc687055386e\"\n             class=\"icon-arrow-right null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow-right\"/>\n        </svg>\n    \n\n\n\n            </div>\n\n            <div id=\"zoom-product-slides\" class=\"swiper-wrapper product-slides\"\n                 role=\"list\"\n                 aria-label=\"Product slides\" aria-hidden=\"true\">\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"0\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg?q=80\"\n                                 alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 1\"\n                                 title=\"60688 WIRED EARBUDS WIRED EARBUDS, Pink\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"1\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg?q=80\"\n                                 alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 2\"\n                                 title=\"60688 WIRED EARBUDS WIRED EARBUDS, Pink\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"2\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg?q=80\"\n                                 alt=\"Diesel - 60688 WIRED EARBUDS WIRED EARBUDS, Unisex's Pink wired earbuds and charms in Pink - 3\"\n                                 title=\"60688 WIRED EARBUDS WIRED EARBUDS, Pink\"/>\n                        </div>\n                    </div>\n                \n            </div>\n        </div>\n    </div>\n</div>\n",
+        "giftLivingWrapperHTML": "    <div class=\"container-informations find-in-store-only-message d-none\" hidden>\n       <span class=\"in-stock-icon\">\n           \n\n\n    \n    \n        \n        <svg id=\"icon-alert-triangle-b282c9661053c12e9e71f9dfe5\"\n             class=\"icon-alert-triangle null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#alert-triangle\"/>\n        </svg>\n    \n\n\n\n       </span>\n        <span class=\"only-store\">\n            This product is available only in store\n        </span>\n    </div>\n\n\n\n\n\n\n\n\n\n\n    \n\n<form method=\"GET\" data-component=\"CartShipment\" data-pdp=\"true\" action=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-RetailInfoDialog\">\n    <input type=\"hidden\" name=\"pid\" value=\"8057924267035\"/>\n    <input type=\"hidden\" name=\"available\" value=\"true\"/>\n    <input type=\"hidden\" name=\"isPreorder\" value=\"null\" />\n    <input type=\"hidden\" name=\"market\" value=\"Diesel_NA\"/>\n    \n        <div class=\"js-find-in-store\" data-url=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-AuthenticationBoundComponent?component=membersBopisProduct&amp;membersOnly=false\">\n        </div>\n    \n</form>\n\n"
+      },
+      "resources": {
+        "info_selectforstock": "Select Styles for Availability",
+        "assistiveSelectedText": "selected"
+      },
+      "isMembersOnly": false,
+      "customerAuthenticated": false,
+      "isMemberOnlyWrapperTemplate": "<div class=\"js-members-only-unlock d-none\">\n    <div class=\"product-content__labelContainer mb-3 d-flex\">\n        <span class=\"product-content__onlyMembersIcon\">\n\n\n    \n    \n        \n        <svg id=\"icon-unlock-dd0324c90728012a84e7962355\"\n             class=\"icon-unlock null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#unlock\"/>\n        </svg>\n    \n\n\n</span>\n        <span class=\"product-content__onlyMembersLabel text-micro\">MEMBERS ONLY</span>\n    </div>\n</div>\n\n<div class=\"js-members-only-lock \">\n    <div class=\"product-content__labelContainer mb-3 d-flex\">\n        <span class=\"product-content__onlyMembersIcon\">\n\n\n    \n    \n        \n        <svg id=\"icon-lock-9c75317db61b1780bf139c1bb4\"\n             class=\"icon-lock null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#lock\"/>\n        </svg>\n    \n\n\n</span>\n        <span class=\"product-content__onlyMembersLabel text-micro\">MEMBERS ONLY:</span>\n        <a href=\"javascript:void(0)\"\n            data-navigation-panel=\"login-navdialog\"\n            data-component=\"SidePanel\"\n            class=\"js_login-page-pdp\">\n            <span class=\"pl-1\">LOGIN</span>\n        </a>\n    </div>\n</div>",
+      "productInformationBadgesTemplate": "<div class=\"product-content__badgeContainer\">\n    \r\n\r\n\r\n\r\n<div class=\"pdp-commercialbadges-container\">\r\n        \r\n\r\n        \r\n        \r\n            \r\n        \r\n\r\n        \r\n</div>\r\n\n</div>\n\n\n",
+      "pdpAllDetailsBadgesTemplate": "<div class=\"pdp-productbadges-container\">\n    \n        \n            <div class=\"product-badges standard product-badges-item\">\n                <div class=\"plp__tile__badge\">\n                    \n                    <span class=\"text-micro\">Final Sale - No Returns or Exchanges</span>\n                </div>\n            </div>\n        \n    \n</div>",
+      "isTile": false
+    },
+    "product_variation_endpoint": "https://diesel.com/.../product-variation?pid=DP11350PHIN01&quantity=1",
+    "json_ld": [
+      {
+        "@context": "http://schema.org/",
+        "@type": "Product",
+        "name": "Pink wired earbuds and charms",
+        "description": "Crisp, balanced audio;Tangle-free cable;Hands-free control – Built-in mic lets you take calls or control music effortlessly;Signature pink Diesel charms;Universal USB-C connector – Easy plug-and-play with most USB-C audio devices",
+        "mpn": "8057924267035",
+        "sku": "8057924267035",
+        "brand": {
+          "@type": "Thing",
+          "name": "Diesel"
+        },
+        "image": [
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw43fe2f43/images/large/DP1135_0PHIN_01_F.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw56f5ddd1/images/large/DP1135_0PHIN_01_E.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw95ee70e8/images/large/DP1135_0PHIN_01_A.jpg"
+        ],
+        "offers": {
+          "url": "https://diesel.com/en-us/earbuds/60688-wired-earbuds-wired-earbuds-pink/8057924267035.html",
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "99.95",
+          "availability": "http://schema.org/InStock"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "name": "Homepage",
+              "@id": "https://diesel.com/en-us/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "name": "Women",
+              "@id": "https://diesel.com/en-us/woman/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "name": "Accessories",
+              "@id": "https://diesel.com/en-us/woman/accessories/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "name": "Tech Accessories",
+              "@id": "https://diesel.com/en-us/woman/technology/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "name": "Audio",
+              "@id": "https://diesel.com/en-us/woman/technology-audio/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "name": "Earbuds",
+              "@id": "https://diesel.com/en-us/woman/accessories/technology/earbuds/"
+            }
+          }
+        ]
+      }
+    ],
+    "utag_data": {
+      "locale": "en_US",
+      "store_country": "us",
+      "order_currency": "USD",
+      "product_badges": [
+        ""
+      ],
+      "product_condition": [
+        ""
+      ],
+      "product_id": [
+        "DP11350PHIN"
+      ],
+      "product_id_mfc": [
+        "DP11350PHIN01"
+      ],
+      "page_name": "60688 WIRED EARBUDS WIRED EARBUDS",
+      "page_context_title": "60688 wired earbuds wired earbuds",
+      "page_type": "product",
+      "page_context_type": "product",
+      "product_name": [
+        "60688 WIRED EARBUDS WIRED EARBUDS"
+      ],
+      "product_brand": [
+        "Diesel"
+      ],
+      "product_unit_price": [
+        "99.95"
+      ],
+      "product_net_price": [
+        "99.95"
+      ],
+      "product_old_price": [
+        ""
+      ],
+      "product_sale_price": [
+        "99.95"
+      ],
+      "product_category": [
+        "diesel-woman-footwearandaccessories-technology-earbuds"
+      ],
+      "product_sku": [
+        "8057924267035"
+      ],
+      "product_ean": [
+        "8057924267035"
+      ],
+      "product_season": [
+        "SS 2027"
+      ],
+      "product_newin": [
+        "0"
+      ],
+      "product_color": [
+        "01"
+      ],
+      "product_size": [
+        "UNI"
+      ],
+      "page_name_onload": "60688 WIRED EARBUDS WIRED EARBUDS",
+      "user_anonymous": "true",
+      "user_authenticated": "false",
+      "user_registered": "false",
+      "customer_id": "abIooqjNFRsdQ3rJ4vXdAQKrgJ",
+      "isBot": "false",
+      "isGoogleBot": "false",
+      "customer_ip_address": "106.202.126.52",
+      "customer_type": "prospect",
+      "customer_status": "new"
+    }
+  }
+}

@@ -1,0 +1,2209 @@
+{
+  "source_url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+  "final_url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+  "scraped_at": "2026-12-28T10:06:27+00:00",
+  "product_id": "A265890KICX900",
+  "pid_from_link": "A265890KICX900",
+  "product": {
+    "id": "A265890KICX900",
+    "master_id": "A265890KICX",
+    "style_code": "A265890KICX",
+    "name": "Nylon jacket with quilted shoulders and zip pockets",
+    "name_for_tile": "Nylon jacket with quilted shoulders and zip pockets",
+    "name_with_attributes": "Nylon jacket with quilted shoulders and zip pockets",
+    "brand": "Diesel",
+    "gender": "Man",
+    "product_type": "variationGroup",
+    "rating": 5,
+    "available": true,
+    "in_stock": true,
+    "availability": {
+      "isPreOrder": false,
+      "messages": [],
+      "additionalMessages": [],
+      "isStock": true,
+      "inStockDate": null
+    },
+    "price": {
+      "amount": 375,
+      "currency": "USD",
+      "formatted": "$375.00",
+      "decimal": "375.00",
+      "list_amount": null,
+      "list_formatted": null,
+      "on_sale": false,
+      "further_markdown": false
+    },
+    "selected_color": {
+      "id": "900",
+      "name": "Black"
+    },
+    "colors": [
+      {
+        "id": "81E",
+        "name": "Navy Blue",
+        "selected": false,
+        "available": true,
+        "swatch_css": "background-color:#002859",
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=81E&pid=A265890KICX900&quantity=1",
+        "images": [
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg"
+        ]
+      },
+      {
+        "id": "900",
+        "name": "Black",
+        "selected": true,
+        "available": true,
+        "swatch_css": "background-color:#000000",
+        "url": "https://diesel.com/en-us/product-variation?pid=A265890KICX900&quantity=1",
+        "images": [
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg"
+        ]
+      }
+    ],
+    "sizes": [
+      {
+        "id": "XS",
+        "name": "XS",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XS&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "S",
+        "name": "S",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=S&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "M",
+        "name": "M",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=M&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "L",
+        "name": "L",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=L&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "XL",
+        "name": "XL",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XL&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "XXL",
+        "name": "XXL",
+        "selected": false,
+        "available": true,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XXL&pid=A265890KICX900&quantity=1"
+      },
+      {
+        "id": "3XL",
+        "name": "3XL",
+        "selected": false,
+        "available": false,
+        "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=3XL&pid=A265890KICX900&quantity=1"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+        "url_small": null,
+        "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1",
+        "title": "J-GLORY-T92, Black",
+        "index": "0"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+        "url_small": null,
+        "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2",
+        "title": "J-GLORY-T92, Black",
+        "index": "1"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+        "url_small": null,
+        "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3",
+        "title": "J-GLORY-T92, Black",
+        "index": "2"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+        "url_small": null,
+        "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4",
+        "title": "J-GLORY-T92, Black",
+        "index": "3"
+      },
+      {
+        "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+        "url_medium": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+        "url_small": null,
+        "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5",
+        "title": "J-GLORY-T92, Black",
+        "index": "4"
+      }
+    ],
+    "description": {
+      "short": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+      "long": "Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style.",
+      "product_short": "Nylon jacket with quilted shoulders and zip pockets",
+      "editorial_composition": "100%Polyamide-Nylon",
+      "short_editorial_composition": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+      "style_id": "A265890KICX",
+      "details": [
+        "Mock neck",
+        "Quilted shoulder details",
+        "Four zip pockets",
+        "Zip cuffs"
+      ],
+      "composition": [
+        "100%Polyamide-Nylon"
+      ],
+      "care_instructions": [
+        {
+          "title": "Washing",
+          "description": "Wash at 30° C - Delicate cycle"
+        },
+        {
+          "title": "Bleaching",
+          "description": "Do not bleach"
+        },
+        {
+          "title": "Machine Drying",
+          "description": "Do not tumble dry"
+        },
+        {
+          "title": "Ironing",
+          "description": "Iron at max 110 °C"
+        },
+        {
+          "title": "Dry Cleaning",
+          "description": "Do not dry clean"
+        },
+        {
+          "title": "Natural Drying",
+          "description": "Line dry in the shade"
+        }
+      ],
+      "size_and_fit_notes": [
+        "Model is wearing a size L and is 182 cm /  5'10''",
+        "Check the size chart to choose the correct size."
+      ],
+      "size_and_fit": [
+        "Model is wearing a size L and is 182 cm / 5'10''",
+        "Check the size chart to choose the correct size."
+      ],
+      "model": "Model is wearing a size L and is 182 cm /  5'10''",
+      "fitting": "Check the size chart to choose the correct size."
+    },
+    "category": {
+      "id": "diesel-man-denimandclothing-jackets-jackets",
+      "name": "JACKETS",
+      "shopTheLookSuffixList": "C, F; I, F",
+      "shopTheLookSuggestionsSuffixList": "C|F, F|C",
+      "VTOtype": null,
+      "isFragrancesCategory": null
+    },
+    "category_ids_path": [
+      "diesel-man-denimandclothing-jackets-jackets",
+      "diesel-man-denimandclothing-jackets",
+      "diesel-man-apparel",
+      "diesel-man"
+    ],
+    "breadcrumbs": [
+      {
+        "position": 1,
+        "name": "Homepage",
+        "url": "https://diesel.com/en-us/"
+      },
+      {
+        "position": 2,
+        "name": "Men",
+        "url": "https://diesel.com/en-us/man/"
+      },
+      {
+        "position": 3,
+        "name": "Apparel",
+        "url": "https://diesel.com/en-us/man/apparel/"
+      },
+      {
+        "position": 4,
+        "name": "Jackets and Outerwear",
+        "url": "https://diesel.com/en-us/man/jackets/"
+      },
+      {
+        "position": 5,
+        "name": "JACKETS",
+        "url": "https://diesel.com/en-us/man/jackets/jackets/"
+      }
+    ],
+    "tags": [
+      "Jackets and Outerwear",
+      "field"
+    ],
+    "badges": {
+      "badge_text": "responsible",
+      "tile_side_badge": null,
+      "sale_badge": null,
+      "new_product_badge": null,
+      "private_badge": null,
+      "coming_soon_badge": null,
+      "show_unisex_badge": false
+    },
+    "promotions": [
+      {
+        "calloutMsg": "",
+        "details": "",
+        "enabled": true,
+        "id": "FilterNotShippableToUS",
+        "name": null,
+        "promotionClass": "PRODUCT",
+        "rank": null
+      }
+    ],
+    "attributes": [
+      {
+        "id": "DieselCustomAttributes",
+        "name": "Diesel Custom Attributes",
+        "attributes": [
+          {
+            "label": "Fit guide",
+            "value": {
+              "0119_A1": {
+                "XS": {
+                  "cm": 51.5,
+                  "in": 20.27555
+                },
+                "S": {
+                  "cm": 53.5,
+                  "in": 21.06295
+                },
+                "M": {
+                  "cm": 55.5,
+                  "in": 21.85035
+                },
+                "L": {
+                  "cm": 57.5,
+                  "in": 22.63775
+                },
+                "XL": {
+                  "cm": 60.5,
+                  "in": 23.81885
+                },
+                "XXL": {
+                  "cm": 63.5,
+                  "in": 24.99995
+                },
+                "3XL": {
+                  "cm": 66.5,
+                  "in": 26.18105
+                }
+              },
+              "0119_B2": {
+                "XS": {
+                  "cm": 42.5,
+                  "in": 16.73225
+                },
+                "S": {
+                  "cm": 43.9,
+                  "in": 17.28343
+                },
+                "M": {
+                  "cm": 45.3,
+                  "in": 17.83461
+                },
+                "L": {
+                  "cm": 46.7,
+                  "in": 18.38579
+                },
+                "XL": {
+                  "cm": 49.1,
+                  "in": 19.33067
+                },
+                "XXL": {
+                  "cm": 51.5,
+                  "in": 20.27555
+                },
+                "3XL": {
+                  "cm": 53.9,
+                  "in": 21.22043
+                }
+              },
+              "0119_H12": {
+                "XS": {
+                  "cm": 60.6,
+                  "in": 23.85822
+                },
+                "S": {
+                  "cm": 62.9,
+                  "in": 24.76373
+                },
+                "M": {
+                  "cm": 65.2,
+                  "in": 25.66924
+                },
+                "L": {
+                  "cm": 67.5,
+                  "in": 26.57475
+                },
+                "XL": {
+                  "cm": 68.3,
+                  "in": 26.88971
+                },
+                "XXL": {
+                  "cm": 69.1,
+                  "in": 27.20467
+                },
+                "3XL": {
+                  "cm": 69.9,
+                  "in": 27.51963
+                }
+              },
+              "0119_J1": {
+                "XS": {
+                  "cm": 58.3,
+                  "in": 22.95271
+                },
+                "S": {
+                  "cm": 59.6,
+                  "in": 23.46452
+                },
+                "M": {
+                  "cm": 60.9,
+                  "in": 23.97633
+                },
+                "L": {
+                  "cm": 62.2,
+                  "in": 24.48814
+                },
+                "XL": {
+                  "cm": 63.5,
+                  "in": 24.99995
+                },
+                "XXL": {
+                  "cm": 64.8,
+                  "in": 25.51176
+                },
+                "3XL": {
+                  "cm": 66.1,
+                  "in": 26.02357
+                }
+              }
+            }
+          },
+          {
+            "label": "MicroColor",
+            "value": "Black"
+          }
+        ]
+      }
+    ],
+    "fit_guide": {
+      "0119_A1": {
+        "XS": {
+          "cm": 51.5,
+          "in": 20.27555
+        },
+        "S": {
+          "cm": 53.5,
+          "in": 21.06295
+        },
+        "M": {
+          "cm": 55.5,
+          "in": 21.85035
+        },
+        "L": {
+          "cm": 57.5,
+          "in": 22.63775
+        },
+        "XL": {
+          "cm": 60.5,
+          "in": 23.81885
+        },
+        "XXL": {
+          "cm": 63.5,
+          "in": 24.99995
+        },
+        "3XL": {
+          "cm": 66.5,
+          "in": 26.18105
+        }
+      },
+      "0119_B2": {
+        "XS": {
+          "cm": 42.5,
+          "in": 16.73225
+        },
+        "S": {
+          "cm": 43.9,
+          "in": 17.28343
+        },
+        "M": {
+          "cm": 45.3,
+          "in": 17.83461
+        },
+        "L": {
+          "cm": 46.7,
+          "in": 18.38579
+        },
+        "XL": {
+          "cm": 49.1,
+          "in": 19.33067
+        },
+        "XXL": {
+          "cm": 51.5,
+          "in": 20.27555
+        },
+        "3XL": {
+          "cm": 53.9,
+          "in": 21.22043
+        }
+      },
+      "0119_H12": {
+        "XS": {
+          "cm": 60.6,
+          "in": 23.85822
+        },
+        "S": {
+          "cm": 62.9,
+          "in": 24.76373
+        },
+        "M": {
+          "cm": 65.2,
+          "in": 25.66924
+        },
+        "L": {
+          "cm": 67.5,
+          "in": 26.57475
+        },
+        "XL": {
+          "cm": 68.3,
+          "in": 26.88971
+        },
+        "XXL": {
+          "cm": 69.1,
+          "in": 27.20467
+        },
+        "3XL": {
+          "cm": 69.9,
+          "in": 27.51963
+        }
+      },
+      "0119_J1": {
+        "XS": {
+          "cm": 58.3,
+          "in": 22.95271
+        },
+        "S": {
+          "cm": 59.6,
+          "in": 23.46452
+        },
+        "M": {
+          "cm": 60.9,
+          "in": 23.97633
+        },
+        "L": {
+          "cm": 62.2,
+          "in": 24.48814
+        },
+        "XL": {
+          "cm": 63.5,
+          "in": 24.99995
+        },
+        "XXL": {
+          "cm": 64.8,
+          "in": 25.51176
+        },
+        "3XL": {
+          "cm": 66.1,
+          "in": 26.02357
+        }
+      }
+    },
+    "size_chart": {
+      "id": "dsl-top-men-25",
+      "url": "https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/MeasuringGuide-Layer?measuringGuideName=dsl-top-men-25&sizeChartId=sizechart-dsl-top-men-25&fitguideVersion=enhanced&productID=A265890KICX900&categoryID=diesel-man-denimandclothing-jackets-jackets",
+      "raw": "dsl-top-men-25"
+    },
+    "variation_attributes": [
+      {
+        "id": "color",
+        "name": "Color",
+        "swatchable": true,
+        "values": [
+          {
+            "id": "81E",
+            "value": "81E",
+            "name": "Navy Blue",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=81E&pid=A265890KICX900&quantity=1",
+            "swatch_css": "background-color:#002859",
+            "images": [
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+                "alt": "J-GLORY-T92, Navy Blue",
+                "title": "J-GLORY-T92, Navy Blue"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+                "alt": "J-GLORY-T92, Navy Blue",
+                "title": "J-GLORY-T92, Navy Blue"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+                "alt": "J-GLORY-T92, Navy Blue",
+                "title": "J-GLORY-T92, Navy Blue"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+                "alt": "J-GLORY-T92, Navy Blue",
+                "title": "J-GLORY-T92, Navy Blue"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg",
+                "alt": "J-GLORY-T92, Navy Blue",
+                "title": "J-GLORY-T92, Navy Blue"
+              }
+            ]
+          },
+          {
+            "id": "900",
+            "value": "900",
+            "name": "Black",
+            "selected": true,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?pid=A265890KICX900&quantity=1",
+            "swatch_css": "background-color:#000000",
+            "images": [
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+                "alt": "J-GLORY-T92, Black",
+                "title": "J-GLORY-T92, Black"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+                "alt": "J-GLORY-T92, Black",
+                "title": "J-GLORY-T92, Black"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+                "alt": "J-GLORY-T92, Black",
+                "title": "J-GLORY-T92, Black"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+                "alt": "J-GLORY-T92, Black",
+                "title": "J-GLORY-T92, Black"
+              },
+              {
+                "url": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+                "alt": "J-GLORY-T92, Black",
+                "title": "J-GLORY-T92, Black"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "size",
+        "name": "Size",
+        "swatchable": false,
+        "values": [
+          {
+            "id": "XS",
+            "value": "XS",
+            "name": "XS",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XS&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "S",
+            "value": "S",
+            "name": "S",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=S&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "M",
+            "value": "M",
+            "name": "M",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=M&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "L",
+            "value": "L",
+            "name": "L",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=L&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "XL",
+            "value": "XL",
+            "name": "XL",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XL&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "XXL",
+            "value": "XXL",
+            "name": "XXL",
+            "selected": false,
+            "available": true,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XXL&pid=A265890KICX900&quantity=1"
+          },
+          {
+            "id": "3XL",
+            "value": "3XL",
+            "name": "3XL",
+            "selected": false,
+            "available": false,
+            "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=3XL&pid=A265890KICX900&quantity=1"
+          }
+        ]
+      }
+    ],
+    "variants_raw": {
+      "attrCount": 1,
+      "productsAllPreorder": false,
+      "result": [
+        {
+          "value": "XS",
+          "isAvailable": true
+        },
+        {
+          "value": "S",
+          "isAvailable": true
+        },
+        {
+          "value": "M",
+          "isAvailable": true
+        },
+        {
+          "value": "L",
+          "isAvailable": true
+        },
+        {
+          "value": "XL",
+          "isAvailable": true
+        },
+        {
+          "value": "XXL",
+          "isAvailable": true
+        },
+        {
+          "value": "3XL",
+          "isAvailable": false
+        },
+        {
+          "value": "XS",
+          "isAvailable": true
+        },
+        {
+          "value": "S",
+          "isAvailable": true
+        },
+        {
+          "value": "M",
+          "isAvailable": true
+        },
+        {
+          "value": "L",
+          "isAvailable": true
+        },
+        {
+          "value": "XL",
+          "isAvailable": true
+        },
+        {
+          "value": "XXL",
+          "isAvailable": true
+        },
+        {
+          "value": "3XL",
+          "isAvailable": false
+        }
+      ]
+    },
+    "quantity": {
+      "selected": 1,
+      "min": 1,
+      "max": 10
+    },
+    "urls": {
+      "product_page": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+      "selected_variant": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html?dwvar_A265890KICX900_color=900&quantity=1"
+    }
+  },
+  "page": {
+    "title": "Men's Nylon jacket with quilted shoulders and zip pockets | Black | Diesel US",
+    "meta_description": "Discover J-GLORY-T92, Men's Nylon jacket with quilted shoulders and zip pockets in Black. Shop the largest assortment on Diesel US Official Store. New arrivals, every day!",
+    "canonical_url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+    "h1": "Nylon jacket with quilted shoulders and zip pockets",
+    "json_ld_product": {
+      "@context": "http://schema.org/",
+      "@type": "Product",
+      "name": "Nylon jacket with quilted shoulders and zip pockets",
+      "description": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+      "mpn": "A265890KICX900",
+      "sku": "A265890KICX900",
+      "brand": {
+        "@type": "Thing",
+        "name": "Diesel"
+      },
+      "image": [
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+        "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg"
+      ],
+      "offers": {
+        "url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "375.00",
+        "availability": "http://schema.org/InStock"
+      }
+    },
+    "breadcrumbs": [
+      {
+        "position": 1,
+        "name": "Homepage",
+        "url": "https://diesel.com/en-us/"
+      },
+      {
+        "position": 2,
+        "name": "Men",
+        "url": "https://diesel.com/en-us/man/"
+      },
+      {
+        "position": 3,
+        "name": "Apparel",
+        "url": "https://diesel.com/en-us/man/apparel/"
+      },
+      {
+        "position": 4,
+        "name": "Jackets and Outerwear",
+        "url": "https://diesel.com/en-us/man/jackets/"
+      },
+      {
+        "position": 5,
+        "name": "JACKETS",
+        "url": "https://diesel.com/en-us/man/jackets/jackets/"
+      }
+    ],
+    "utag_data": {
+      "locale": "en_US",
+      "store_country": "us",
+      "order_currency": "USD",
+      "product_badges": [
+        ""
+      ],
+      "product_condition": [
+        ""
+      ],
+      "product_id": [
+        "A265890KICX"
+      ],
+      "product_id_mfc": [
+        "A265890KICX900"
+      ],
+      "page_name": "J-GLORY-T92",
+      "page_context_title": "j-glory-t92",
+      "page_type": "product",
+      "page_context_type": "product",
+      "product_name": [
+        "J-GLORY-T92"
+      ],
+      "product_brand": [
+        "Diesel"
+      ],
+      "product_unit_price": [
+        "375.00"
+      ],
+      "product_net_price": [
+        "375.00"
+      ],
+      "product_old_price": [
+        ""
+      ],
+      "product_sale_price": [
+        "375.00"
+      ],
+      "product_category": [
+        "diesel-man-denimandclothing-jackets-jackets"
+      ],
+      "product_sku": [
+        "A265890KICX900"
+      ],
+      "product_ean": [
+        ""
+      ],
+      "product_season": [
+        "SS 2027"
+      ],
+      "product_newin": [
+        "0"
+      ],
+      "product_color": [
+        "900"
+      ],
+      "product_size": [
+        ""
+      ],
+      "page_name_onload": "J-GLORY-T92",
+      "user_anonymous": "true",
+      "user_authenticated": "false",
+      "user_registered": "false",
+      "customer_id": "abKnuf0SNvUEKhfPOBGY8uh5Fl",
+      "isBot": "false",
+      "isGoogleBot": "false",
+      "customer_ip_address": "106.202.126.52",
+      "customer_type": "prospect",
+      "customer_status": "new"
+    },
+    "long_description": "Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style.",
+    "style_id": "A265890KICX",
+    "fitting_notes": [
+      "Model is wearing a size L and is 182 cm / 5'10''",
+      "Check the size chart to choose the correct size."
+    ],
+    "composition": [
+      "100%Polyamide-Nylon"
+    ],
+    "details_list": [
+      "Mock neck",
+      "Quilted shoulder details",
+      "Four zip pockets",
+      "Zip cuffs"
+    ],
+    "care_instructions": [
+      {
+        "title": "Washing",
+        "description": "Wash at 30° C - Delicate cycle"
+      },
+      {
+        "title": "Bleaching",
+        "description": "Do not bleach"
+      },
+      {
+        "title": "Machine Drying",
+        "description": "Do not tumble dry"
+      },
+      {
+        "title": "Ironing",
+        "description": "Iron at max 110 °C"
+      },
+      {
+        "title": "Dry Cleaning",
+        "description": "Do not dry clean"
+      },
+      {
+        "title": "Natural Drying",
+        "description": "Line dry in the shade"
+      }
+    ],
+    "size_chart_url": "https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/MeasuringGuide-Layer?measuringGuideName=dsl-top-men-25&sizeChartId=sizechart-dsl-top-men-25&fitguideVersion=enhanced&productID=A265890KICX900&categoryID=diesel-man-denimandclothing-jackets-jackets"
+  },
+  "raw": {
+    "product_variation_api": {
+      "action": "Product-Variation",
+      "queryString": "pid=A265890KICX900&quantity=1",
+      "locale": "en_US",
+      "originalUri": "https://diesel.com/en-us/product-variation?pid=A265890KICX900&quantity=1",
+      "product": {
+        "uuid": "66352c2f38e1cc8748e835d835",
+        "id": "A265890KICX900",
+        "productName": "Nylon jacket with quilted shoulders and zip pockets",
+        "productNameForTile": "Nylon jacket with quilted shoulders and zip pockets",
+        "productType": "variationGroup",
+        "brand": "Diesel",
+        "isVariant": false,
+        "isContentAssetTop": null,
+        "productAssetTop": null,
+        "isContentAssetBottom": null,
+        "productAssetBottom": null,
+        "sectionDescription": null,
+        "isFinalSale": false,
+        "finalSaleMessage": null,
+        "cartFinalSaleMessage": null,
+        "exchangeFinalSaleMessage": null,
+        "selectedColor": {
+          "ID": "900",
+          "value": "900",
+          "description": null,
+          "displayValue": "Black"
+        },
+        "price": {
+          "sales": {
+            "value": 375,
+            "currency": "USD",
+            "formatted": "$375.00",
+            "decimalPrice": "375.00",
+            "furtherMarkdown": false
+          },
+          "list": null,
+          "basedOnProductId": "8055058972801",
+          "html": "<div class=\"product-tile-body__price \">\n    \n        \n        \n\n    \n</div>\n"
+        },
+        "renderedPrice": "<div class=\"product-tile-body__price \">\n    \n        \n        \n    \n\n    <div class=\"price-default\">\n        \n            \n            <span class=\"value \">\n                \n\n    \n        \n        $375\n    \n\n\n            </span>\n        \n\n        \n    </div>\n\n    \r\n    \r\n\r\n\r\n<div class=\"price-info-omnibus\">\r\n    \r\n    \r\n</div>\r\n\r\n\n\n\n    \n</div>\n",
+        "images": {
+          "large": [
+            {
+              "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+              "index": "0",
+              "title": "J-GLORY-T92, Black",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+              "index": "1",
+              "title": "J-GLORY-T92, Black",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+              "index": "2",
+              "title": "J-GLORY-T92, Black",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+              "index": "3",
+              "title": "J-GLORY-T92, Black",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            },
+            {
+              "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5",
+              "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+              "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+              "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+              "index": "4",
+              "title": "J-GLORY-T92, Black",
+              "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+              "raw": {},
+              "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80",
+              "displaySet": [
+                {
+                  "query": "(max-width: 414px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1000&sh=1500&sm=fit"
+                },
+                {
+                  "query": "(min-width: 415px) and (max-width: 768px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=768&sh=1024&sm=fit"
+                },
+                {
+                  "query": "(min-width: 768px) and (max-width: 1440px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=862&sh=1149&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1441px) and (max-width: 1680px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1006&sh=1341&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1681px) and (max-width: 1920px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=800&sh=1068&sm=fit"
+                },
+                {
+                  "query": "(min-width: 1921px) and (max-width: 2560px)",
+                  "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1045&sh=1561&sm=fit"
+                }
+              ]
+            }
+          ],
+          "small": []
+        },
+        "selectedQuantity": 1,
+        "minOrderQuantity": 1,
+        "maxOrderQuantity": 10,
+        "variationAttributes": [
+          {
+            "attributeId": "color",
+            "displayName": "Color",
+            "id": "color",
+            "swatchable": true,
+            "values": [
+              {
+                "id": "81E",
+                "description": null,
+                "displayValue": "Navy Blue",
+                "value": "81E",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "hexColor": "background-color:#002859",
+                "displayBorder": true,
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=81E&pid=A265890KICX900&quantity=1",
+                "images": {
+                  "large": [
+                    {
+                      "alt": "J-GLORY-T92, Navy Blue",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+                      "index": "0",
+                      "title": "J-GLORY-T92, Navy Blue",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw4653029a/images/large/A26589_0KICX_81E_F.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Navy Blue",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+                      "index": "1",
+                      "title": "J-GLORY-T92, Navy Blue",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw106c666b/images/large/A26589_0KICX_81E_E.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Navy Blue",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+                      "index": "2",
+                      "title": "J-GLORY-T92, Navy Blue",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2eb5a66d/images/large/A26589_0KICX_81E_A.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Navy Blue",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+                      "index": "3",
+                      "title": "J-GLORY-T92, Navy Blue",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw5045f9d2/images/large/A26589_0KICX_81E_C.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Navy Blue",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg",
+                      "index": "4",
+                      "title": "J-GLORY-T92, Navy Blue",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw44735d0c/images/large/A26589_0KICX_81E_I.jpg?q=80"
+                    }
+                  ]
+                },
+                "category": {
+                  "id": ""
+                }
+              },
+              {
+                "id": "900",
+                "description": null,
+                "displayValue": "Black",
+                "value": "900",
+                "selected": true,
+                "selectable": true,
+                "vtoId": "",
+                "hexColor": "background-color:#000000",
+                "displayBorder": true,
+                "url": "https://diesel.com/en-us/product-variation?pid=A265890KICX900&quantity=1",
+                "images": {
+                  "large": [
+                    {
+                      "alt": "J-GLORY-T92, Black",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+                      "index": "0",
+                      "title": "J-GLORY-T92, Black",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Black",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+                      "index": "1",
+                      "title": "J-GLORY-T92, Black",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Black",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+                      "index": "2",
+                      "title": "J-GLORY-T92, Black",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Black",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+                      "index": "3",
+                      "title": "J-GLORY-T92, Black",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80"
+                    },
+                    {
+                      "alt": "J-GLORY-T92, Black",
+                      "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+                      "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+                      "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+                      "index": "4",
+                      "title": "J-GLORY-T92, Black",
+                      "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+                      "raw": {},
+                      "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80"
+                    }
+                  ]
+                },
+                "category": {
+                  "id": ""
+                }
+              }
+            ],
+            "selectedValue": {}
+          },
+          {
+            "attributeId": "size",
+            "displayName": "Size",
+            "id": "size",
+            "swatchable": false,
+            "values": [
+              {
+                "id": "XS",
+                "description": null,
+                "displayValue": "XS",
+                "value": "XS",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XS&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "S",
+                "description": null,
+                "displayValue": "S",
+                "value": "S",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=S&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "M",
+                "description": null,
+                "displayValue": "M",
+                "value": "M",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=M&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "L",
+                "description": null,
+                "displayValue": "L",
+                "value": "L",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=L&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "XL",
+                "description": null,
+                "displayValue": "XL",
+                "value": "XL",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XL&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "XXL",
+                "description": null,
+                "displayValue": "XXL",
+                "value": "XXL",
+                "selected": false,
+                "selectable": true,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=XXL&pid=A265890KICX900&quantity=1"
+              },
+              {
+                "id": "3XL",
+                "description": null,
+                "displayValue": "3XL",
+                "value": "3XL",
+                "selected": false,
+                "selectable": false,
+                "vtoId": "",
+                "url": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=3XL&pid=A265890KICX900&quantity=1"
+              }
+            ],
+            "selectedValue": null,
+            "resetUrl": "https://diesel.com/en-us/product-variation?dwvar_A265890KICX900_color=900&dwvar_A265890KICX900_size=&pid=A265890KICX900&quantity=1"
+          }
+        ],
+        "category": {
+          "id": "diesel-man-denimandclothing-jackets-jackets",
+          "name": "JACKETS",
+          "shopTheLookSuffixList": "C, F; I, F",
+          "shopTheLookSuggestionsSuffixList": "C|F, F|C",
+          "VTOtype": null,
+          "isFragrancesCategory": null
+        },
+        "variants": {
+          "attrCount": 1,
+          "productsAllPreorder": false,
+          "result": [
+            {
+              "value": "XS",
+              "isAvailable": true
+            },
+            {
+              "value": "S",
+              "isAvailable": true
+            },
+            {
+              "value": "M",
+              "isAvailable": true
+            },
+            {
+              "value": "L",
+              "isAvailable": true
+            },
+            {
+              "value": "XL",
+              "isAvailable": true
+            },
+            {
+              "value": "XXL",
+              "isAvailable": true
+            },
+            {
+              "value": "3XL",
+              "isAvailable": false
+            },
+            {
+              "value": "XS",
+              "isAvailable": true
+            },
+            {
+              "value": "S",
+              "isAvailable": true
+            },
+            {
+              "value": "M",
+              "isAvailable": true
+            },
+            {
+              "value": "L",
+              "isAvailable": true
+            },
+            {
+              "value": "XL",
+              "isAvailable": true
+            },
+            {
+              "value": "XXL",
+              "isAvailable": true
+            },
+            {
+              "value": "3XL",
+              "isAvailable": false
+            }
+          ]
+        },
+        "longDescription": "Jacket in nylon with long sleeves and quilted details on the shoulders. Features multiple zip pockets on the chest and sides, zip cuffs, and snap buttons at the hem. Diesel logo patch on the sleeve completes the style.",
+        "shortDescription": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+        "productShortDescription": "Nylon jacket with quilted shoulders and zip pockets",
+        "additionalPDPPromoAssets": [],
+        "deliveryPDPAccordionAssets": [],
+        "styleDescription": null,
+        "washDescription": null,
+        "editorialComposition": "100%Polyamide-Nylon",
+        "shortEditorialComposition": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+        "closure": null,
+        "productsPurchaseLimitNumber": 0,
+        "measurementsShortDescription": null,
+        "careInstructions": [
+          {
+            "title": "Washing",
+            "icon": {},
+            "description": "Wash at 30° C - Delicate cycle"
+          },
+          {
+            "title": "Bleaching",
+            "icon": {},
+            "description": "Do not bleach"
+          },
+          {
+            "title": "Machine Drying",
+            "icon": {},
+            "description": "Do not tumble dry"
+          },
+          {
+            "title": "Ironing",
+            "icon": {},
+            "description": "Iron at max 110 °C"
+          },
+          {
+            "title": "Dry Cleaning",
+            "icon": {},
+            "description": "Do not dry clean"
+          },
+          {
+            "title": "Natural Drying",
+            "icon": {},
+            "description": "Line dry in the shade"
+          }
+        ],
+        "sensorialNotes": [],
+        "ingredientsAndDisposal": null,
+        "disposalSidePanel": null,
+        "productInfoBlocks": [],
+        "sizeAndFitNotes": [
+          "Model is wearing a size L and is 182 cm /  5'10''",
+          "Check the size chart to choose the correct size."
+        ],
+        "tags": [
+          {
+            "name": "Jackets and Outerwear",
+            "url": {}
+          },
+          {
+            "name": "field",
+            "url": {}
+          }
+        ],
+        "masterID": "A265890KICX",
+        "videoUrl": null,
+        "additionalBanners": [],
+        "findStockistsUrl": null,
+        "notifyOnAvailable": false,
+        "recommendationProducts": {},
+        "isRelatedProductsDisabled": null,
+        "isATRecommendationsDisabled": null,
+        "isDenim": false,
+        "isJeans": false,
+        "productAsset": null,
+        "rating": 5,
+        "inWishList": null,
+        "promotions": [
+          {
+            "calloutMsg": "",
+            "details": "",
+            "enabled": true,
+            "id": "FilterNotShippableToUS",
+            "name": null,
+            "promotionClass": "PRODUCT",
+            "rank": null
+          }
+        ],
+        "attributes": [
+          {
+            "ID": "DieselCustomAttributes",
+            "name": "Diesel Custom Attributes",
+            "attributes": [
+              {
+                "label": "Fit guide",
+                "value": [
+                  "{\n  \"0119_A1\": {\n    \"XS\": {\n      \"cm\": 51.5000,\n      \"in\": 20.27555\n    },\n    \"S\": {\n      \"cm\": 53.5000,\n      \"in\": 21.06295\n    },\n    \"M\": {\n      \"cm\": 55.5000,\n      \"in\": 21.85035\n    },\n    \"L\": {\n      \"cm\": 57.5000,\n      \"in\": 22.63775\n    },\n    \"XL\": {\n      \"cm\": 60.5000,\n      \"in\": 23.81885\n    },\n    \"XXL\": {\n      \"cm\": 63.5000,\n      \"in\": 24.99995\n    },\n    \"3XL\": {\n      \"cm\": 66.5000,\n      \"in\": 26.18105\n    }\n  },\n  \"0119_B2\": {\n    \"XS\": {\n      \"cm\": 42.5000,\n      \"in\": 16.73225\n    },\n    \"S\": {\n      \"cm\": 43.9000,\n      \"in\": 17.28343\n    },\n    \"M\": {\n      \"cm\": 45.3000,\n      \"in\": 17.83461\n    },\n    \"L\": {\n      \"cm\": 46.7000,\n      \"in\": 18.38579\n    },\n    \"XL\": {\n      \"cm\": 49.1000,\n      \"in\": 19.33067\n    },\n    \"XXL\": {\n      \"cm\": 51.5000,\n      \"in\": 20.27555\n    },\n    \"3XL\": {\n      \"cm\": 53.9000,\n      \"in\": 21.22043\n    }\n  },\n  \"0119_H12\": {\n    \"XS\": {\n      \"cm\": 60.6000,\n      \"in\": 23.85822\n    },\n    \"S\": {\n      \"cm\": 62.9000,\n      \"in\": 24.76373\n    },\n    \"M\": {\n      \"cm\": 65.2000,\n      \"in\": 25.66924\n    },\n    \"L\": {\n      \"cm\": 67.5000,\n      \"in\": 26.57475\n    },\n    \"XL\": {\n      \"cm\": 68.3000,\n      \"in\": 26.88971\n    },\n    \"XXL\": {\n      \"cm\": 69.1000,\n      \"in\": 27.20467\n    },\n    \"3XL\": {\n      \"cm\": 69.9000,\n      \"in\": 27.51963\n    }\n  },\n  \"0119_J1\": {\n    \"XS\": {\n      \"cm\": 58.3000,\n      \"in\": 22.95271\n    },\n    \"S\": {\n      \"cm\": 59.6000,\n      \"in\": 23.46452\n    },\n    \"M\": {\n      \"cm\": 60.9000,\n      \"in\": 23.97633\n    },\n    \"L\": {\n      \"cm\": 62.2000,\n      \"in\": 24.48814\n    },\n    \"XL\": {\n      \"cm\": 63.5000,\n      \"in\": 24.99995\n    },\n    \"XXL\": {\n      \"cm\": 64.8000,\n      \"in\": 25.51176\n    },\n    \"3XL\": {\n      \"cm\": 66.1000,\n      \"in\": 26.02357\n    }\n  }\n}"
+                ]
+              },
+              {
+                "label": "MicroColor",
+                "value": [
+                  "Black"
+                ]
+              }
+            ]
+          }
+        ],
+        "availability": {
+          "isPreOrder": false,
+          "messages": [],
+          "additionalMessages": [],
+          "isStock": true,
+          "inStockDate": null
+        },
+        "available": true,
+        "backInStockNotificationEnabled": true,
+        "showBackInStockNotification": false,
+        "options": [],
+        "quantities": [
+          {
+            "value": "1",
+            "selected": true,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=1"
+          },
+          {
+            "value": "2",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=2"
+          },
+          {
+            "value": "3",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=3"
+          },
+          {
+            "value": "4",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=4"
+          },
+          {
+            "value": "5",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=5"
+          },
+          {
+            "value": "6",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=6"
+          },
+          {
+            "value": "7",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=7"
+          },
+          {
+            "value": "8",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=8"
+          },
+          {
+            "value": "9",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=9"
+          },
+          {
+            "value": "10",
+            "selected": false,
+            "url": "/en-us/product-variation?pid=A265890KICX900&quantity=10"
+          }
+        ],
+        "sizeChartId": "sizechart-dsl-top-men-25",
+        "guideJson": "{\n  \"0119_A1\": {\n    \"XS\": {\n      \"cm\": 51.5000,\n      \"in\": 20.27555\n    },\n    \"S\": {\n      \"cm\": 53.5000,\n      \"in\": 21.06295\n    },\n    \"M\": {\n      \"cm\": 55.5000,\n      \"in\": 21.85035\n    },\n    \"L\": {\n      \"cm\": 57.5000,\n      \"in\": 22.63775\n    },\n    \"XL\": {\n      \"cm\": 60.5000,\n      \"in\": 23.81885\n    },\n    \"XXL\": {\n      \"cm\": 63.5000,\n      \"in\": 24.99995\n    },\n    \"3XL\": {\n      \"cm\": 66.5000,\n      \"in\": 26.18105\n    }\n  },\n  \"0119_B2\": {\n    \"XS\": {\n      \"cm\": 42.5000,\n      \"in\": 16.73225\n    },\n    \"S\": {\n      \"cm\": 43.9000,\n      \"in\": 17.28343\n    },\n    \"M\": {\n      \"cm\": 45.3000,\n      \"in\": 17.83461\n    },\n    \"L\": {\n      \"cm\": 46.7000,\n      \"in\": 18.38579\n    },\n    \"XL\": {\n      \"cm\": 49.1000,\n      \"in\": 19.33067\n    },\n    \"XXL\": {\n      \"cm\": 51.5000,\n      \"in\": 20.27555\n    },\n    \"3XL\": {\n      \"cm\": 53.9000,\n      \"in\": 21.22043\n    }\n  },\n  \"0119_H12\": {\n    \"XS\": {\n      \"cm\": 60.6000,\n      \"in\": 23.85822\n    },\n    \"S\": {\n      \"cm\": 62.9000,\n      \"in\": 24.76373\n    },\n    \"M\": {\n      \"cm\": 65.2000,\n      \"in\": 25.66924\n    },\n    \"L\": {\n      \"cm\": 67.5000,\n      \"in\": 26.57475\n    },\n    \"XL\": {\n      \"cm\": 68.3000,\n      \"in\": 26.88971\n    },\n    \"XXL\": {\n      \"cm\": 69.1000,\n      \"in\": 27.20467\n    },\n    \"3XL\": {\n      \"cm\": 69.9000,\n      \"in\": 27.51963\n    }\n  },\n  \"0119_J1\": {\n    \"XS\": {\n      \"cm\": 58.3000,\n      \"in\": 22.95271\n    },\n    \"S\": {\n      \"cm\": 59.6000,\n      \"in\": 23.46452\n    },\n    \"M\": {\n      \"cm\": 60.9000,\n      \"in\": 23.97633\n    },\n    \"L\": {\n      \"cm\": 62.2000,\n      \"in\": 24.48814\n    },\n    \"XL\": {\n      \"cm\": 63.5000,\n      \"in\": 24.99995\n    },\n    \"XXL\": {\n      \"cm\": 64.8000,\n      \"in\": 25.51176\n    },\n    \"3XL\": {\n      \"cm\": 66.1000,\n      \"in\": 26.02357\n    }\n  }\n}",
+        "sizeChartJson": "dsl-top-men-25",
+        "sizeChart": "dsl-top-men-25",
+        "selectedProductUrl": "/en-us/jackets/j-glory-t92-black/A265890KICX900.html?dwvar_A265890KICX900_color=900&quantity=1",
+        "readyToOrder": false,
+        "online": true,
+        "onlineFlag": true,
+        "pageTitle": null,
+        "pageDescription": null,
+        "pageKeywords": null,
+        "pageMetaTags": [
+          {},
+          {}
+        ],
+        "template": null,
+        "isLiteProduct": false,
+        "displayStoreLocatorLiving": false,
+        "categoryIdsPath": [
+          "diesel-man-denimandclothing-jackets-jackets",
+          "diesel-man-denimandclothing-jackets",
+          "diesel-man-apparel",
+          "diesel-man"
+        ],
+        "isSpecialProductType": true,
+        "specialProductType": null,
+        "giftcardDenominations": [],
+        "isViaEmail": false,
+        "giftcardCustomAmountLabel": "$50 - $1500",
+        "giftcardCustomAmountError": "amount must to be between $50.00 and $1,500.00",
+        "giftcardRecipientName": null,
+        "giftcardRecipientEmail": null,
+        "giftcardRecipientMessage": null,
+        "fitguideVersion": "enhanced",
+        "fitguideSketches": {},
+        "isOrderable": true,
+        "measuringGuideName": "dsl-top-men-25",
+        "availableForInStorePickup": true,
+        "showPreorderButton": false,
+        "customIsPreorder": null,
+        "preorderInStockDate": "",
+        "preorderInStock": false,
+        "customPreorderReleaseDate": null,
+        "customPreorderReleaseDateLabel": "",
+        "preorderDefaultEstimateMessage": null,
+        "preorderBadgeText": "Pre-order",
+        "show360widget": null,
+        "vntanaUUID": "",
+        "vntanaFolder": "trial",
+        "dgaStyle": null,
+        "dgaWaistRise": null,
+        "dgaLook": null,
+        "fit": null,
+        "denimWidget": null,
+        "denimWidgetImage": {
+          "alt": "Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1",
+          "url": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "urlMedium": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "urlLarge": "/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "index": "0",
+          "title": "J-GLORY-T92, Black",
+          "absURL": "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "raw": {},
+          "dis": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80",
+          "displaySet": [
+            {
+              "query": "(max-width: 414px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1000&sh=1500&sm=fit"
+            },
+            {
+              "query": "(min-width: 415px) and (max-width: 768px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=768&sh=1024&sm=fit"
+            },
+            {
+              "query": "(min-width: 768px) and (max-width: 1440px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=862&sh=1149&sm=fit"
+            },
+            {
+              "query": "(min-width: 1441px) and (max-width: 1680px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1006&sh=1341&sm=fit"
+            },
+            {
+              "query": "(min-width: 1681px) and (max-width: 1920px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=800&sh=1068&sm=fit"
+            },
+            {
+              "query": "(min-width: 1921px) and (max-width: 2560px)",
+              "image": "https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1045&sh=1561&sm=fit"
+            }
+          ]
+        },
+        "isSecondHand": null,
+        "availableSize": null,
+        "productCondition": null,
+        "isNotShippableToStore": false,
+        "customMessagePDP": {},
+        "pdpLogo": "logo/diesel-hollow-logo",
+        "conditions": null,
+        "isSecondHandCollection": false,
+        "introResponsible": "",
+        "productNameWithAttributes": "Nylon jacket with quilted shoulders and zip pockets",
+        "modelImageSize": "Model is wearing a size L and is 182 cm /  5'10''",
+        "fittingInfo": "Check the size chart to choose the correct size.",
+        "dgaFit": false,
+        "DlogoSuperiorQuality": false,
+        "hasDenimWidget": false,
+        "isDieselLibrary": false,
+        "isResponsible": false,
+        "responsibleSectionDescription": null,
+        "responsibleContents": [],
+        "modelFabricColor": "A265890KICX81E",
+        "virtualTryOnModelId": null,
+        "isVirtualTryOnEnabledOnPDP": false,
+        "virtualTryOn360VideoLink": null,
+        "virtualTryOnProductLink": null,
+        "virtualTryOnType": null,
+        "cantReturn": null,
+        "cantReturnMessage": null,
+        "isMembersOnly": false,
+        "saleBadge": null,
+        "privateBadge": null,
+        "comingSoonBadge": null,
+        "newProductBadge": null,
+        "badgeIcon": null,
+        "badgeText": "responsible",
+        "badgeHexBordercolor": null,
+        "badgeHexTextColor": null,
+        "badgeBorderStyle": null,
+        "notifyWhenAvailableHtml": "",
+        "gender": "Man",
+        "genderCode": "M",
+        "showUnisexBadge": false,
+        "BadgeObject": {
+          "commercialBadgesLimit": 2,
+          "productBadgesLimit": 3,
+          "responsibleBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "promoBadge": {
+            "isPromo": true,
+            "promoBadges": []
+          },
+          "preorderBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "membersOnly": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "comingSoonBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "unisexBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "newArrival": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "textBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "textBadgePdp": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "collectionBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "stockBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "defaultStyle": {
+            "styles": ""
+          },
+          "virtualTryOnBadge": {
+            "show": false,
+            "text": "",
+            "style": "",
+            "icon": "",
+            "tileLayer": "",
+            "showExtraInfo": false,
+            "showExtraMessage": false,
+            "showCalloutMsg": true,
+            "extraInfo": "",
+            "extraMessage": "",
+            "extraInfoIcon": "",
+            "pdpHierarchy": -1,
+            "plpHierarchy": -1,
+            "promoBadgePriority": "",
+            "responsibleBadge": {
+              "isResponsible": false
+            },
+            "membersOnlyBadge": false,
+            "iconColor": "",
+            "reservationBadge": false
+          },
+          "responsibleBadges": [],
+          "commercialBadges": [],
+          "productBadges": []
+        },
+        "hasBadgePriority": false,
+        "showPromoLoginCTA": {
+          "show": false
+        },
+        "tileSideBadge": null,
+        "enableLivestory": false,
+        "hreflangs": null,
+        "productCertificationTag": null,
+        "pdpVideo": null,
+        "wishListMaster": "A265890KICX",
+        "variationGroup": {},
+        "sdd": "<!-- \"undefined\" -->\n<!-- Location:  -->\n\n",
+        "renderedImageGallery": "<div id=\"pdpCarousel-A265890KICX900\" class=\"carousel slide pdp-base-carousel\" aria-roledescription=\"carousel\">\n    <div class=\"swiper-container swiper product-slider-container js-product-slider-container\" data-component=\"PdpCarouselComponent\" data-swiper-active-index=\"0\" id=\"pdpMainCarousel\" data-play-label=\"Play\" data-pause-label=\"Pause\">\n        <button type=\"button\" class=\"swiper-player js-swiper-player d-none\" aria-label=\"Pause\">\n            <div class=\"play-container\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-play-3fc6b81a6267fd9b66e7e46900\"\n             class=\"icon-play null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#play\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"pause-container\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-pause-bf7760f1c68e0febccbe4c8380\"\n             class=\"icon-pause null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#pause\"/>\n        </svg>\n    \n\n\n\n            </div>\n        </button>\n        \n        <div class=\"pdp-carousel-nav\">\n            <div class=\"swiper-button-prev\" aria-controls=\"swiperCarousel-items\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-a3304e00e65efa4fb6810112e2\"\n             class=\"icon-arrow null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"swiper-pagination product-carousel-pagination\" aria-hidden=\"true\"></div>\n            <div class=\"swiper-button-next\" aria-controls=\"swiperCarousel-items\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-right-d0ece96a457a9daa283f2d0a12\"\n             class=\"icon-arrow-right null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow-right\"/>\n        </svg>\n    \n\n\n\n            </div>\n        </div>\n        \n        <div id=\"swiperCarousel-items\" class=\"swiper-wrapper product-slides\" role=\"list\" aria-label=\"Product slides\">\n            \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"0\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            \n                                                \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        \n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\" class=\"primary-image\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1\" decoding=\"async\" fetchpriority=\"high\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"1\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            \n                                            <source srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        \n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\" class=\"\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2\" decoding=\"async\" fetchpriority=\"auto\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"2\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        <img class=\"lazyload \" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3\" decoding=\"async\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"3\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        <img class=\"lazyload \" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4\" decoding=\"async\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n                    \n                        <div class=\"swiper-slide product-slide\" role=\"listitem\" aria-roledescription=\"slide\" aria-hidden=\"true\" data-real-index=\"4\">\n                            <button class=\"swiper-thumbnail-clickable-zone\" type=\"button\" aria-label=\"Zoom Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5\"></button>\n                            <picture class=\"product-tile-image__picture\">\n                                \n                                    \n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1000&amp;sh=1500&amp;sm=fit\" media=\"(max-width: 414px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=768&amp;sh=1024&amp;sm=fit\" media=\"(min-width: 415px) and (max-width: 768px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=862&amp;sh=1149&amp;sm=fit\" media=\"(min-width: 768px) and (max-width: 1440px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1006&amp;sh=1341&amp;sm=fit\" media=\"(min-width: 1441px) and (max-width: 1680px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=800&amp;sh=1068&amp;sm=fit\" media=\"(min-width: 1681px) and (max-width: 1920px)\" />\n                                        \n                                            <source data-srcset=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?sw=1045&amp;sh=1561&amp;sm=fit\" media=\"(min-width: 1921px) and (max-width: 2560px)\" />\n                                        \n                                        <img class=\"lazyload \" src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" data-src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5\" decoding=\"async\"/>\n                                    \n                                     <noscript>\n                                        <img src=\"https://diesel.com/dw/image/v2/BBLG_PRD/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\" alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5\"/>\n                                    </noscript>\n                                \n                            </picture>\n                        </div>\n                    \n                    \n                \n            \n        </div>\n    </div>\n</div>\n<div class=\"container-button-sticky\">\n    <button data-user-action=\"shopTheLookModal\"\n        class=\"button secondary has-icon btn-anchor-shop-the-look js-btn-anchor-shop-the-look btn-anchor-shop-the-look--switch d-none\">\n        <span class=\"button__icon\">\n            \n\n\n    \n    \n        \n        <svg id=\"icon-styling-advisor-043251c49cea7be87d9b161776\"\n             class=\"icon-styling-advisor null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#styling-advisor\"/>\n        </svg>\n    \n\n\n\n        </span>\n        <span class=\"button__content\">\n            Complete the look\n        </span>\n    </button>\n\n    \n            <button type=\"button\"\n                    data-id=\"A265890KICX900\"\n                    style=\"display: none\"\n                    data-virtualtryonmodelid=\"\"\n                    data-suffix-list=\"\"\n                    data-url=\"https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html\"\n                    data-vto-request-url=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-GetVtoModalTemplate?pid=A265890KICX900\"\n                    data-title=\"Nylon jacket with quilted shoulders and zip pockets\"\n                    data-subtitle=\"Nylon jacket with quilted shoulders and zip pockets\"\n                    data-price=\"$375.00\"\n                    data-toggle=\"modal\"\n                    data-target=\"#virtualTryOn\"\n                    data-vto-type=\"null\"\n                    class=\"button secondary has-icon virtual_try_on-try-it-on-ar red js-virtual-try-on-open-button\"\n                    title=\"Try it on ar\"\n                    aria-label=\"Try it on\"\n                    aria-haspopup=\"dialog\"\n                    aria-controls=\"virtualTryOn\">\n                <span class=\"button__icon\">\n                       \n\n\n    \n    \n        \n        <svg id=\"icon-camera-vto-ed4ceafcfdc4ce55fda9dede41\"\n             class=\"icon-camera-vto null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#camera-vto\"/>\n        </svg>\n    \n\n\n\n                </span>\n                <span class=\"button__content\">\n                    Try it on\n                </span>\n            </button>\n    \n\n    \n</div>\n<div class=\"notify-me-message container-success-message success-message d-none\">\r\n    <div class=\"success-message__content\">\r\n        <p>\r\n            You'll receive an email when the item is available.\r\n        </p>\r\n        \n\n\n    \n    \n        \n        <svg id=\"icon-check-white-bce2203ca41ad9dbfab68a0f7d\"\n             class=\"icon-check-white null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#check-white\"/>\n        </svg>\n    \n\n\n\r\n    </div>\r\n</div>",
+        "renderedFullScreenImages": "<div class=\"product-fullscreen-images-wrapper js-product-full-screen-images\"  role=\"dialog\" aria-modal=\"true\" aria-hidden=\"true\">\n    <div class=\"carousel slide pdp-base-carousel\">\n        <div class=\"swiper swiper-container swiper product-slider-container\" id=\"pdpOverlayCarousel\">\n            <button class=\"close-modal js-close-fullscreen-pdp-overlay\" aria-label=\"close modal\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-close-edeb02a90dd7af5b0d1b001231\"\n             class=\"icon-close null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#close\"/>\n        </svg>\n    \n\n\n\n            </button>\n             <div class=\"swiper-button-prev\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-19eba0a10c450c6ae6894ae9c9\"\n             class=\"icon-arrow null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow\"/>\n        </svg>\n    \n\n\n\n            </div>\n            <div class=\"swiper-button-next\">\n                \n\n\n    \n    \n        \n        <svg id=\"icon-arrow-right-110b7d701df6d8431d1af55704\"\n             class=\"icon-arrow-right null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#arrow-right\"/>\n        </svg>\n    \n\n\n\n            </div>\n\n            <div id=\"zoom-product-slides\" class=\"swiper-wrapper product-slides\"\n                 role=\"list\"\n                 aria-label=\"Product slides\" aria-hidden=\"true\">\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"0\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg?q=80\"\n                                 alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 1\"\n                                 title=\"J-GLORY-T92, Black\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"1\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg?q=80\"\n                                 alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 2\"\n                                 title=\"J-GLORY-T92, Black\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"2\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg?q=80\"\n                                 alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 3\"\n                                 title=\"J-GLORY-T92, Black\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"3\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg?q=80\"\n                                 alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 4\"\n                                 title=\"J-GLORY-T92, Black\"/>\n                        </div>\n                    </div>\n                \n                    <div class=\"swiper-slide product-slide\" role=\"listitem\">\n                        <div class=\"swiper-zoom-container\" data-swiper-zoom=\"3\">\n                            \n                            <img class=\"d-block img-fluid product-image\"\n                                 data-image-index=\"4\"\n                                 data-is-thron=\"false\"\n                                 src=\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\"\n                                 data-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\"\n                                 data-medium-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\"\n                                 data-large-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\"\n                                 data-full-src=\"/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg?q=80\"\n                                 alt=\"Diesel - J-GLORY-T92, Man's Nylon jacket with quilted shoulders and zip pockets in Black - 5\"\n                                 title=\"J-GLORY-T92, Black\"/>\n                        </div>\n                    </div>\n                \n            </div>\n        </div>\n    </div>\n</div>\n",
+        "giftLivingWrapperHTML": "    <div class=\"container-informations find-in-store-only-message d-none\" hidden>\n       <span class=\"in-stock-icon\">\n           \n\n\n    \n    \n        \n        <svg id=\"icon-alert-triangle-954b2b45d2d470935e5e361e97\"\n             class=\"icon-alert-triangle null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#alert-triangle\"/>\n        </svg>\n    \n\n\n\n       </span>\n        <span class=\"only-store\">\n            This product is available only in store\n        </span>\n    </div>\n\n\n\n\n\n\n\n\n\n\n    \n\n<form method=\"GET\" data-component=\"CartShipment\" data-pdp=\"true\" action=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-RetailInfoDialog\">\n    <input type=\"hidden\" name=\"pid\" value=\"A265890KICX900\"/>\n    <input type=\"hidden\" name=\"available\" value=\"true\"/>\n    <input type=\"hidden\" name=\"isPreorder\" value=\"false\" />\n    <input type=\"hidden\" name=\"market\" value=\"Diesel_NA\"/>\n    \n        <div class=\"js-find-in-store\" data-url=\"https://diesel.com/on/demandware.store/Sites-DieselUS-Site/en_US/Product-AuthenticationBoundComponent?component=membersBopisProduct&amp;membersOnly=false\">\n        </div>\n    \n</form>\n\n"
+      },
+      "resources": {
+        "info_selectforstock": "Select Styles for Availability",
+        "assistiveSelectedText": "selected"
+      },
+      "isMembersOnly": false,
+      "customerAuthenticated": false,
+      "isMemberOnlyWrapperTemplate": "<div class=\"js-members-only-unlock d-none\">\n    <div class=\"product-content__labelContainer mb-3 d-flex\">\n        <span class=\"product-content__onlyMembersIcon\">\n\n\n    \n    \n        \n        <svg id=\"icon-unlock-f60136fe6e82e1a78ad30cd251\"\n             class=\"icon-unlock null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#unlock\"/>\n        </svg>\n    \n\n\n</span>\n        <span class=\"product-content__onlyMembersLabel text-micro\">MEMBERS ONLY</span>\n    </div>\n</div>\n\n<div class=\"js-members-only-lock \">\n    <div class=\"product-content__labelContainer mb-3 d-flex\">\n        <span class=\"product-content__onlyMembersIcon\">\n\n\n    \n    \n        \n        <svg id=\"icon-lock-3b6cf86936ee2a9d426cfb21e1\"\n             class=\"icon-lock null null\"\n             \n            \n                aria-hidden=\"true\"\n            \n        >\n            <use xlink:href=\"/on/demandware.static/Sites-DieselUS-Site/-/default/dw7c43135c/imgs/sprite.svg#lock\"/>\n        </svg>\n    \n\n\n</span>\n        <span class=\"product-content__onlyMembersLabel text-micro\">MEMBERS ONLY:</span>\n        <a href=\"javascript:void(0)\"\n            data-navigation-panel=\"login-navdialog\"\n            data-component=\"SidePanel\"\n            class=\"js_login-page-pdp\">\n            <span class=\"pl-1\">LOGIN</span>\n        </a>\n    </div>\n</div>",
+      "productInformationBadgesTemplate": "<div class=\"product-content__badgeContainer\">\n    \r\n\r\n\r\n\r\n<div class=\"pdp-commercialbadges-container\">\r\n        \r\n\r\n        \r\n        \r\n            \r\n        \r\n\r\n        \r\n</div>\r\n\n</div>\n\n\n",
+      "pdpAllDetailsBadgesTemplate": "<div class=\"pdp-productbadges-container\">\n    \n</div>",
+      "isTile": false
+    },
+    "product_variation_endpoint": "https://diesel.com/.../product-variation?pid=A265890KICX900&quantity=1",
+    "json_ld": [
+      {
+        "@context": "http://schema.org/",
+        "@type": "Product",
+        "name": "Nylon jacket with quilted shoulders and zip pockets",
+        "description": "Mock neck;Quilted shoulder details;Four zip pockets;Zip cuffs",
+        "mpn": "A265890KICX900",
+        "sku": "A265890KICX900",
+        "brand": {
+          "@type": "Thing",
+          "name": "Diesel"
+        },
+        "image": [
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw88d27088/images/large/A26589_0KICX_900_C.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwb9791fbf/images/large/A26589_0KICX_900_I.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dwc8fffd80/images/large/A26589_0KICX_900_F.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw2621cfb0/images/large/A26589_0KICX_900_A.jpg",
+          "https://diesel.com/on/demandware.static/-/Sites-diesel-master-catalog/default/dw58c9cddf/images/large/A26589_0KICX_900_E.jpg"
+        ],
+        "offers": {
+          "url": "https://diesel.com/en-us/jackets/j-glory-t92-black/A265890KICX900.html",
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "375.00",
+          "availability": "http://schema.org/InStock"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "name": "Homepage",
+              "@id": "https://diesel.com/en-us/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "name": "Men",
+              "@id": "https://diesel.com/en-us/man/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "name": "Apparel",
+              "@id": "https://diesel.com/en-us/man/apparel/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "name": "Jackets and Outerwear",
+              "@id": "https://diesel.com/en-us/man/jackets/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "name": "JACKETS",
+              "@id": "https://diesel.com/en-us/man/jackets/jackets/"
+            }
+          }
+        ]
+      }
+    ],
+    "utag_data": {
+      "locale": "en_US",
+      "store_country": "us",
+      "order_currency": "USD",
+      "product_badges": [
+        ""
+      ],
+      "product_condition": [
+        ""
+      ],
+      "product_id": [
+        "A265890KICX"
+      ],
+      "product_id_mfc": [
+        "A265890KICX900"
+      ],
+      "page_name": "J-GLORY-T92",
+      "page_context_title": "j-glory-t92",
+      "page_type": "product",
+      "page_context_type": "product",
+      "product_name": [
+        "J-GLORY-T92"
+      ],
+      "product_brand": [
+        "Diesel"
+      ],
+      "product_unit_price": [
+        "375.00"
+      ],
+      "product_net_price": [
+        "375.00"
+      ],
+      "product_old_price": [
+        ""
+      ],
+      "product_sale_price": [
+        "375.00"
+      ],
+      "product_category": [
+        "diesel-man-denimandclothing-jackets-jackets"
+      ],
+      "product_sku": [
+        "A265890KICX900"
+      ],
+      "product_ean": [
+        ""
+      ],
+      "product_season": [
+        "SS 2027"
+      ],
+      "product_newin": [
+        "0"
+      ],
+      "product_color": [
+        "900"
+      ],
+      "product_size": [
+        ""
+      ],
+      "page_name_onload": "J-GLORY-T92",
+      "user_anonymous": "true",
+      "user_authenticated": "false",
+      "user_registered": "false",
+      "customer_id": "abKnuf0SNvUEKhfPOBGY8uh5Fl",
+      "isBot": "false",
+      "isGoogleBot": "false",
+      "customer_ip_address": "106.202.126.52",
+      "customer_type": "prospect",
+      "customer_status": "new"
+    }
+  }
+}
