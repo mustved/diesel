@@ -137,8 +137,10 @@ def extract_size_chart(size_chart_url) -> dict:
     response = Requests(size_chart_url)
     if not response or response.status_code != 200:
         return None
-
+    
     content_html = response.json().get("content", "")
+    # with open("size_html.html","w") as f:
+    #     f.write(content_html)
     if not content_html:
         return None
 
@@ -153,37 +155,83 @@ def extract_size_chart(size_chart_url) -> dict:
         if val and label:
             size_map[val] = label
 
-    # Har size ke table se dimension -> measurement extract karo
-    product_measurements = {}
+    # 1. Product measurements: har size ke liye cm aur in alag-alag extract karo
+    product_cm = {}
+    product_in = {}
     for table_div in chart_sel.xpath('//div[@id="fitguide-content-01"]//div[@data-size]'):
         size_code = table_div.attrib.get("data-size", "")
         size_label = size_map.get(size_code, size_code)
-        rows = {}
+        rows_cm = {}
+        rows_in = {}
         for tr in table_div.xpath(".//table//tr"):
-            cells = [c.xpath("normalize-space(.)").get() for c in tr.xpath("./td")]
-            if len(cells) >= 2:
-                rows[cells[0]] = cells[1]
-        if rows:
-            product_measurements[size_label] = rows
-    if product_measurements:
-        size_chart["product_measurements"] = product_measurements
+            label = tr.xpath("normalize-space(./td[1])").get()
+            val_cm = tr.xpath('normalize-space(./td[2]//span[contains(@class, "js-cm")])').get()
+            val_in = tr.xpath('normalize-space(./td[2]//span[contains(@class, "js-in")])').get()
+            if label:
+                if val_cm:
+                    rows_cm[label] = val_cm
+                if val_in:
+                    rows_in[label] = val_in
+        if rows_cm:
+            product_cm[size_label] = rows_cm
+        if rows_in:
+            product_in[size_label] = rows_in
+    if product_cm or product_in:
+        size_chart["product_measurements"] = {"cm": product_cm, "in": product_in}
 
-    # 2. Body measurements & Size conversion tables extract karo
-    for tab_id, key in [("fitguide-content-02", "body_measurements"), ("fitguide-content-03", "size_conversion")]:
-        table = chart_sel.xpath(f'//div[@id="{tab_id}"]//table')
-        if not table:
-            continue
-        trs = table.xpath(".//tr")
-        if not trs:
-            continue
-        headers = [c.xpath("normalize-space(.)").get() or "Size" for c in trs[0].xpath("./th|./td")]
-        rows = []
-        for tr in trs[1:]:
-            cells = [c.xpath("normalize-space(.)").get() for c in tr.xpath("./th|./td")]
-            if cells:
-                rows.append(dict(zip(headers, cells)) if len(cells) == len(headers) else cells)
-        if rows:
-            size_chart[key] = rows
+    # 2. Body measurements: cm aur in alag-alag extract karo
+    body_table = chart_sel.xpath('//div[@id="fitguide-content-02"]//table')
+    if body_table:
+        trs = body_table.xpath(".//tr")
+        if trs:
+            headers = [c.xpath("normalize-space(.)").get() or "Size" for c in trs[0].xpath("./th|./td")]
+            body_cm = []
+            body_in = []
+            for tr in trs[1:]:
+                size_val = tr.xpath("normalize-space(./td[1])").get()
+                value_tds = tr.xpath("./td[position() > 1]")
+                cm_vals = [size_val] + [td.xpath('normalize-space(.//span[contains(@class, "js-cm")])').get() for td in value_tds]
+                in_vals = [size_val] + [td.xpath('normalize-space(.//span[contains(@class, "js-in")])').get() for td in value_tds]
+                if len(cm_vals) == len(headers):
+                    body_cm.append(dict(zip(headers, cm_vals)))
+                if len(in_vals) == len(headers):
+                    body_in.append(dict(zip(headers, in_vals)))
+            if body_cm or body_in:
+                size_chart["body_measurements"] = {"cm": body_cm, "in": body_in}
+
+    # 3. Size conversion table (rowspan handle karke)
+    conv_table = chart_sel.xpath('//div[@id="fitguide-content-03"]//table')
+    if conv_table:
+        trs = conv_table.xpath(".//tr")
+        if trs:
+            headers = [c.xpath("normalize-space(.)").get() or "Size" for c in trs[0].xpath("./th|./td")]
+            conv_rows = []
+            active_rowspans = {}  # col_idx -> (remaining_rows, value)
+            for tr in trs[1:]:
+                cells_iter = iter(tr.xpath("./th|./td"))
+                row_vals = []
+                for col_idx in range(len(headers)):
+                    if col_idx in active_rowspans:
+                        rem, val = active_rowspans[col_idx]
+                        row_vals.append(val)
+                        if rem > 1:
+                            active_rowspans[col_idx] = (rem - 1, val)
+                        else:
+                            del active_rowspans[col_idx]
+                    else:
+                        cell = next(cells_iter, None)
+                        if cell is None:
+                            row_vals.append("")
+                            continue
+                        val = cell.xpath("normalize-space(.)").get()
+                        rowspan = int(cell.attrib.get("rowspan", 1))
+                        if rowspan > 1:
+                            active_rowspans[col_idx] = (rowspan - 1, val)
+                        row_vals.append(val)
+                if any(row_vals):
+                    conv_rows.append(dict(zip(headers, row_vals)))
+            if conv_rows:
+                size_chart["size_conversion"] = conv_rows
 
     return size_chart
 
@@ -192,6 +240,7 @@ def main() -> dict:
     try:
         # res=Requests('https://diesel.com/en-us/jackets/j-five-wrd-akad-black/A219810AKAD9XX.html')
         # res=Requests('https://diesel.com/en-us/crossbody-bags/1dr-dome-crossbody-multicolor/X10369P9473HB753.html')
+        # res=Requests('https://diesel.com/en-us/small-wallets/d-envelop-tri-fold-coin-xs-ii-blue/X10839P1003T6193.html')
         # assert res.status_code == 200,"response is not 200 !!"
         with open("html_response.html", "r", encoding="utf-8") as f:
             res = f.read()
@@ -255,9 +304,8 @@ def main() -> dict:
         product_details = []
         for group in selector.xpath('//div[@class="pdp_menu-details__container"]/div[contains(@class, "pdp_menu-details__group")]'):
             section_title = group.xpath('normalize-space(./h3//button)').get()
-            if not section_title:
-                continue
-
+            # if not section_title:
+            #     continue
             sub_sections = []
             for title_el in group.xpath('.//div[contains(@class, "ac-panel")]//*[contains(@class, "title")]'):
                 sub_key = title_el.xpath('normalize-space(.)').get()
@@ -281,8 +329,8 @@ def main() -> dict:
         # print("Breadcrumbs:", breadcrumbs)
         # print("Variants:", variants)
         # print("Size Chart URL:", size_chart_url)
-        # print("Size Chart:", json.dumps(size_chart, indent=2))
-        print("Product_Details:", json.dumps(product_details, indent=2, ensure_ascii=False))
+        print("Size Chart:", json.dumps(size_chart, indent=2))
+        # print("Product_Details:", json.dumps(product_details, indent=2, ensure_ascii=False))
 
     except Exception as e:
         print("[ERROR] :", e)
